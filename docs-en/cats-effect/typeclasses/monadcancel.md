@@ -62,7 +62,7 @@ def bracket[A, B](acquire: F[A])(use: A => F[B])(release: A => F[Unit]): F[B]
 
 **`bracket` guarantees:**
 
-1. If `acquire` completed successfully, then `release` **will definitely be executed**
+1. If `use` completed successfully, then `release` **will definitely be executed**
 2. `release` will be executed even if:
     - `use` threw an error
     - The fiber was **cancelled** during `use`

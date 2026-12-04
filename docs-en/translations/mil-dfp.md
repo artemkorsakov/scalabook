@@ -1,16 +1,3 @@
----
-layout: default
-title: Millionaire's DFP
-parent: Translations
-summary: Deriving functionally pure implementations of common data structures.
-nav_order: 4
----
-
-# Millionaire's DFP
-{: .no_toc }
-
-{% include toc.html %}
-
 # Millionaire's DFP
 
 Here we discuss functional programming techniques for implementing commonly used data

@@ -1,17 +1,3 @@
----
-layout: default
-title: Problems 61–80
-parent: Project Euler
-parent_url: /translations/project_euler/
-summary: Solutions to Project Euler problems 61 to 80.
-nav_order: 4
----
-
-# Project Euler: Problems 61–80
-{: .no_toc }
-
-{% include toc.html %}
-
 # Project Euler: Problems 61–80
 
 ## Problem 61

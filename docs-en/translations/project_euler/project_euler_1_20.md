@@ -1,17 +1,3 @@
----
-layout: default
-title: Problems 1–20
-parent: Project Euler
-parent_url: /translations/project_euler/
-summary: Solutions to Project Euler problems 1 to 20.
-nav_order: 1
----
-
-# Project Euler: Problems 1–20
-{: .no_toc }
-
-{% include toc.html %}
-
 # Project Euler: Problems 1–20
 
 ## Problem 1

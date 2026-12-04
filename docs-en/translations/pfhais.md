@@ -1,16 +1,3 @@
----
-layout: default
-title: Parsing Functional Haskell
-parent: Translations
-summary: Reading and understanding the "Parsing Functional Haskell" tutorial.
-nav_order: 9
----
-
-# Parsing Functional Haskell
-{: .no_toc }
-
-{% include toc.html %}
-
 # Parsing Functional Haskell
 
 This section contains a translation and commentary on the "Parsing Functional Haskell"

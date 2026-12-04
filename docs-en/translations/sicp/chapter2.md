@@ -1,16 +1,3 @@
----
-layout: default
-title: Chapter 2
-parent: SICP
-summary: Data abstraction, pairs, sequences, extensibility
-nav_order: 1
----
-
-# SICP: Chapter 2
-{: .no_toc }
-
-{% include toc.html %}
-
 # Chapter 2. Building Abstractions with Data
 
 This chapter turns to another important feature of any programming language:

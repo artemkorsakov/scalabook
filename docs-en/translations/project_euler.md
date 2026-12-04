@@ -1,16 +1,3 @@
----
-layout: default
-title: Project Euler
-parent: Translations
-summary: Solutions to Project Euler problems implemented in Scala.
-nav_order: 2
----
-
-# Project Euler
-{: .no_toc }
-
-{% include toc.html %}
-
 # Project Euler
 
 > [Project Euler](https://projecteuler.net/) is a website dedicated to a series of mathematical and computational problems to be solved with computer programs.

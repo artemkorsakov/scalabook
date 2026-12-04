@@ -1,17 +1,3 @@
----
-layout: default
-title: Problems 21–40
-parent: Project Euler
-parent_url: /translations/project_euler/
-summary: Solutions to Project Euler problems 21 to 40.
-nav_order: 2
----
-
-# Project Euler: Problems 21–40
-{: .no_toc }
-
-{% include toc.html %}
-
 # Project Euler: Problems 21–40
 
 ## Problem 21

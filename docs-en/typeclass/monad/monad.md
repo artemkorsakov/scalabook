@@ -779,7 +779,8 @@ A more detailed discussion of `tailRecM` can be found in the section ["What is t
 **References:**
 
 - [Repository with exercises][sample]
-- [Monad - wikipedia](https://en.wikipedia.org/wiki/Monad_(functional_programming))
+- [Монада - wikipedia](https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BD%D0%B0%D0%B4%D0%B0_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5))
+- [Слово на букву «М», или Монады уже здесь]()
 - [A Monads Approach for Beginners, in Scala - Rock the JVM](https://www.youtube.com/watch?v=d-dy1x33moA&amp;list=PLmtsMNDRU0Bzj7INIrLugi3a_WClwQuiS)
 - [Algebird](https://twitter.github.io/algebird/typeclasses/monad.html)
 - [Cats](https://typelevel.org/cats/typeclasses/monad.html)
@@ -801,6 +802,6 @@ A more detailed discussion of `tailRecM` can be found in the section ["What is t
 - [SKB – Scala Monad](https://leobenkel.com/2021/01/skb-scala-monad/)
 - [Strong Type Systems](https://blog.tmorris.net/posts/strong-type-systems/index.html)
 - [Tour of Scala](https://tourofscala.com/scala/monad)
-- [When you hear 'Monad', think 'Chainable'](https://jamesward.com/2017/10/02/when-you-hear-monad-think-chainable/)
+- [When you hear ‘Monad’, think ‘Chainable’](https://jamesward.com/2017/10/02/when-you-hear-monad-think-chainable/)
 
 [sample]: https://gitverse.ru/scalabook/typeclasses

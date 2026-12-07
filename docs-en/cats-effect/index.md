@@ -210,6 +210,7 @@ Cats Effect offers an expressive and safe way to build parallel systems in Scala
 - [Baeldung: Introduction to Cats Effects](https://www.baeldung.com/scala/cats-effects-intro)
 - [Baeldung: Introduction to Concurrent Programming With Cats Effect Fibers](https://www.baeldung.com/scala/cats-effect-fibers-concurrent-programming)
 - [Baeldung: Difference Between flatMap(), flatTap(), evalMap() and evalTap() in Cats Effect](https://www.baeldung.com/scala/cats-effect)
+- [Cancellation in Cats Effect by Daniel Ciocirlan](https://www.youtube.com/watch?v=X9u3rgPz_zE)
 - [Cats by example – State](https://www.youtube.com/watch?v=T8fhAHw9GM0&amp;list=PLy4hTMY6erDBmvZiEDjtCTP8XCdhaXc2c)
 - [Cats Effect 3 by Daniel Spiewak](https://www.youtube.com/watch?v=KZtVBtOrP50)
 - [Cats Effect 3 for Beginners Part-1](https://yadukrishnan.live/cats-effect-3-for-beginners-part-1)
@@ -226,6 +227,7 @@ Cats Effect offers an expressive and safe way to build parallel systems in Scala
 - [Retry Failing Tasks with Cats and Scala - Alexandru Nedelcu](https://alexn.org/blog/2020/08/03/on-error-retry-loop/)
 - [Retrying Cats Effect Failures With Ease](https://yadukrishnan.live/retrying-cats-effect-failures-with-ease)
 - [Traversing Cats Effect IOs Part-3](https://yadukrishnan.live/traversing-cats-effect-ios-part-3)
+- [Typelevel by Rock the Code](https://www.youtube.com/playlist?list=PLmtsMNDRU0ByzHzqLdoaeuKntdwCCB1d3)
 
 [home]: https://typelevel.org/cats-effect/
 [doc]: https://typelevel.org/cats-effect/docs/getting-started

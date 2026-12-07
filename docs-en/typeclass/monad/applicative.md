@@ -841,6 +841,7 @@ import Scalaz.*
 - [Classic abstractions used in FP](https://habr.com/ru/articles/896660/)
 - [Algebird](https://twitter.github.io/algebird/typeclasses/applicative.html)
 - [Applicative Programming with Effects](https://www.staff.city.ac.uk/~ross/papers/Applicative.html)
+- [Automatic parallelisation of for-comprehensions in Scala 3](https://virtuslab.com/blog/scala/scala-3-automatic-parallelisation-for-comprehensions)
 - [Cats](https://typelevel.org/cats/typeclasses/applicative.html)
 - [Functional Programming in Scala, Second Edition](https://www.manning.com/books/functional-programming-in-scala-second-edition?query=Functional%20Programming%20in%20Scala,%20Second%20Edition)
 - [Functional Programming in Scala, Second Edition, Wiki](https://github.com/fpinscala/fpinscala/wiki/Chapter-12:-Applicative-and-traversable-functors)

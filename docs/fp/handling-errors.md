@@ -1579,6 +1579,7 @@ val houseNumber = config.parse[Int]("house_number").withEither {
 - [Ссылка на репозиторий с упражнениями][sample]
 - [Cats: Ior](https://typelevel.org/cats/datatypes/ior.html)
 - [Cats: Validated](https://typelevel.org/cats/datatypes/validated.html)
+- [Comprehensive Data Validation in Scala](https://scalajobs.com/blog/comprehensive-data-validation-in-scala)
 - [Functional Programming in Scala, Second Edition, Chapter 4](https://www.manning.com/books/functional-programming-in-scala-second-edition?query=Functional%20Programming%20in%20Scala,%20Second%20Edition)
 - [I hate NULL and all its variants!](https://alexn.org/blog/2010/05/25/i-hate-null/)
 - [Making something out of nothing (or, why None is better than NaN and NULL)](https://blog.janestreet.com/making-something-out-of-nothing-or-why-none-is-better-than-nan-and-null/)

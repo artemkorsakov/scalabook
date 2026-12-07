@@ -527,6 +527,7 @@ Yes, and do not be afraid to relax constraints later!
     - [Getting Started with #refined - DevInsideYou](https://www.youtube.com/watch?v=aZsmapo1afQ)
     - [Let The Compiler Help You: How To Make The Most Of Scala's Typesystem - Markus Hauck](https://www.youtube.com/watch?v=hhXPeuJohM4)
     - [Literal types, what are they good for? - Tamer Abdulradi](https://slideslive.com/38907881/literal-types-what-they-are-good-for)
+    - [Opaque types: understanding SIP-35 – Erik Osheim](https://www.youtube.com/watch?v=3a5oE3p3jDA)
     - [Refined types for validated configurations – Viktor Lövgren](https://www.youtube.com/watch?v=C3ciegxMAqA)
     - [Refined types in Scala - Rock the JVM](https://www.youtube.com/watch?v=IDrGbsupaok)
     - [Refinement Types - Tipagem ainda mais forte para Scala - Marcelo Gomes](https://www.youtube.com/watch?v=Zq4rkWs_ybA)

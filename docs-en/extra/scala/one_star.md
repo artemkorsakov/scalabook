@@ -150,6 +150,7 @@
 | [**Property-Based Testing**](https://www.youtube.com/watch?v=FS_VJOQfogc)                                               | Scala 3    | 🇬🇧 EN  | 2023    |                                    |
 | [**Scala 3**](https://www.youtube.com/watch?v=orTmm6OMaLw&amp;list=PLmtsMNDRU0BwsVUbhsH2HMqDMPNhQ0HPc)                     | Scala 3    | 🇬🇧 EN  | 2020    | Rock the JVM (playlist)            |
 | [**Scala Beyond 3.0**](https://www.youtube.com/watch?v=NXTjnowBx-c)                                                    | Scala 3    | 🇬🇧 EN  | 2021    | Martin Odersky                     |
+| [**Scala project from scratch**](https://www.youtube.com/watch?v=EIE-6gx_qi0)                                              |  Scala 3  | 🇬🇧 EN  | 2021   |                         |
 | [**Scala Tips**](https://www.youtube.com/playlist?list=PLmtsMNDRU0Bzj7INIrLugi3a_WClwQuiS)                              | Scala 3    | 🇬🇧 EN  | 2023    | Rock the JVM (playlist)            |
 | [**Scala's Role in PL Ecosystem**](https://www.youtube.com/watch?v=7mTNZeiIK7E)                                         | Scala 3    | 🇬🇧 EN  | 2023    | Martin Odersky                     |
 | [**The Best Scala Libraries I Use in Every Project**](https://www.youtube.com/watch?v=ZymD5NuOwdA)                      | Scala 3    | 🇬🇧 EN  | 2023    | DevInsideYou                       |

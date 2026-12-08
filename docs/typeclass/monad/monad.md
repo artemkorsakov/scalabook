@@ -801,6 +801,7 @@ def tailRecM[A, B](a: A)(f: A => F[Either[A, B]]): F[B]
 - [Scalaz API](https://javadoc.io/doc/org.scalaz/scalaz-core_3/7.3.6/scalaz/Monad.html)
 - [SKB – Scala Monad](https://leobenkel.com/2021/01/skb-scala-monad/)
 - [Strong Type Systems](https://blog.tmorris.net/posts/strong-type-systems/index.html)
+- [The Abstract Future](https://logji.blogspot.com/2014/02/the-abstract-future.html)
 - [Tour of Scala](https://tourofscala.com/scala/monad)
 - [When you hear ‘Monad’, think ‘Chainable’](https://jamesward.com/2017/10/02/when-you-hear-monad-think-chainable/)
 

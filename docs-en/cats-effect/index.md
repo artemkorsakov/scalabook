@@ -207,6 +207,7 @@ Cats Effect offers an expressive and safe way to build parallel systems in Scala
 - [Cats effect documentation][doc]
 - ["Fire and Forget" in Cats Effect](https://habr.com/ru/company/otus/blog/589297/)
 - [A practical guide to error handling in Scala Cats and Cats Effect](https://softwaremill.com/practical-guide-to-error-handling-in-scala-cats-and-cats-effect/)
+- [An IO monad for cats](https://typelevel.org/blog/2017/05/02/io-monad-for-cats.html)
 - [Baeldung: Introduction to Cats Effects](https://www.baeldung.com/scala/cats-effects-intro)
 - [Baeldung: Introduction to Concurrent Programming With Cats Effect Fibers](https://www.baeldung.com/scala/cats-effect-fibers-concurrent-programming)
 - [Baeldung: Difference Between flatMap(), flatTap(), evalMap() and evalTap() in Cats Effect](https://www.baeldung.com/scala/cats-effect)

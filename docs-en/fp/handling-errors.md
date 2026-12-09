@@ -1594,5 +1594,6 @@ Its use is especially justified when:
 - [Null References: The Billion Dollar Mistake](https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-Tony-Hoare/)
 - [Scala Option - a Gentle Introduction](https://www.youtube.com/watch?v=xywCiwNwPEU&amp;list=PLmtsMNDRU0Bzj7INIrLugi3a_WClwQuiS)
 - [The Difference Between Null, Nothing, Nil, None and Unit in Scala - Rock the JVM](https://www.youtube.com/watch?v=0_-jRrdg9Dw&amp;list=PLmtsMNDRU0Bzj7INIrLugi3a_WClwQuiS)
+- [Why Scala Made Me Stop Throwing Exceptions](https://davidmanwaring.medium.com/why-scala-made-me-stop-throwing-exceptions-11d0a4398094)
 
 [sample]: https://gitverse.ru/scalabook/fp

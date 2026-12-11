@@ -109,5 +109,6 @@ Conclusion: Only `innerSecond` satisfies all purity conditions:
 - [Introduction to Functional Programming - Bird, Wadler](https://archive.org/details/introductiontofu0000bird/mode/2up)
 - [Scala3 book](https://docs.scala-lang.org/scala3/book/fp-what-is-fp.html)
 - [What Purity Is and Isn't](https://blog.higher-order.com/blog/2012/09/13/what-purity-is-and-isnt/)
+- [What Referential Transparency can do for you - Luka Jacobowitz](https://www.youtube.com/watch?v=X-cEGEJMx_4)
 
 [sample]: https://gitverse.ru/scalabook/fp

@@ -763,6 +763,7 @@ def remove[A](tree: Tree[A], value: A): Option[Tree[A]] =
 **Ссылки:**
 
 - [Ссылка на репозиторий с упражнениями][sample]
+- [Extreme Cleverness: Functional Data Structures in Scala - Daniel Spiewak](https://www.youtube.com/watch?v=pNhBQJN44YQ)
 - [Functional Programming in Scala, Second Edition, Chapter 3](https://www.manning.com/books/functional-programming-in-scala-second-edition?query=Functional%20Programming%20in%20Scala,%20Second%20Edition)
 - [Introduction to Functional Programming - Bird, Wadler, Chapter 3](https://archive.org/details/introductiontofu0000bird/mode/2up)
 - [Learning Scalaz](http://eed3si9n.com/learning-scalaz/Validation.html#NonEmptyList)

@@ -564,5 +564,6 @@ classDiagram
 - [Functors and things using Scala - Tony Morris](https://blog.tmorris.net/posts/functors-and-things-using-scala/index.html)
 - [Functors, Applicatives, And Monads In Pictures](https://www.adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.html)
 - [More on Monoids and Monads](https://apocalisp.wordpress.com/2010/07/21/more-on-monoids-and-monads/)
+- [The Essence of the Iterator Pattern](https://etorreborre.blogspot.com/2011/06/essence-of-iterator-pattern.html)
 
 [sample]: https://gitverse.ru/scalabook/typeclasses

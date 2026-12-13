@@ -176,5 +176,6 @@ libraryDependencies += "org.typelevel" %% "cats-core" % "@VERSION@"
 **Ссылки:**
 
 - [Cats home page][home]
+- [Cats by example](https://www.youtube.com/playlist?list=PLy4hTMY6erDBmvZiEDjtCTP8XCdhaXc2c)
 
 [home]: https://typelevel.org/cats/

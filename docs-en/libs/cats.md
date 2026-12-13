@@ -176,5 +176,6 @@ Besides the main modules, there are several important projects released separate
 **References:**
 
 - [Cats home page][home]
+- [Cats by example](https://www.youtube.com/playlist?list=PLy4hTMY6erDBmvZiEDjtCTP8XCdhaXc2c)
 
 [home]: https://typelevel.org/cats/

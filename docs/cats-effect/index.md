@@ -225,6 +225,7 @@ Cats Effect предлагает выразительный и безопасн�
 - [Essential Effects by Adam Rosien](https://essentialeffects.dev/)
 - [Flavors of shared state in Cats Effect](https://blog.kubukoz.com/flavors-of-shared-state/)
 - [Herding Cats](https://eed3si9n.com/herding-cats/)
+- [Intro to Cats-Effect (Gavin Bisesi)](https://www.youtube.com/watch?v=83pXEdCpY4A)
 - [Lazy and Eager Computations in Cats using Eval](https://yadukrishnan.live/lazy-and-eager-computations-in-cats-using-eval)
 - [Retry Failing Tasks with Cats and Scala - Alexandru Nedelcu](https://alexn.org/blog/2020/08/03/on-error-retry-loop/)
 - [Retrying Cats Effect Failures With Ease](https://yadukrishnan.live/retrying-cats-effect-failures-with-ease)

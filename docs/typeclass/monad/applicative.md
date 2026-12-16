@@ -840,7 +840,7 @@ import Scalaz.*
 - [Ссылка на репозиторий с упражнениями][sample]
 - [Классические абстракции используемые в ФП](https://habr.com/ru/articles/896660/)
 - [Algebird](https://twitter.github.io/algebird/typeclasses/applicative.html)
-- [Applicative Programming with Effects](https://www.staff.city.ac.uk/~ross/papers/Applicative.html)
+- [Applicative programming with effects - Conor Mcbride, Ross Paterson](https://dl.acm.org/doi/10.1017/s0956796807006326)
 - [Automatic parallelisation of for-comprehensions in Scala 3](https://virtuslab.com/blog/scala/scala-3-automatic-parallelisation-for-comprehensions)
 - [Cats](https://typelevel.org/cats/typeclasses/applicative.html)
 - [Functional Programming in Scala, Second Edition](https://www.manning.com/books/functional-programming-in-scala-second-edition?query=Functional%20Programming%20in%20Scala,%20Second%20Edition)

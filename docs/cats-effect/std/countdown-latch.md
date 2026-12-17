@@ -255,6 +255,7 @@ yield ()
 - [Cats effect Count Down Latch](https://typelevel.org/cats-effect/docs/std/countdown-latch)
 - [Concurrency in Cats Effect 3](https://typelevel.org/blog/concurrency-in-ce3.html)
 - [Essential Effects by Adam Rosien](https://essentialeffects.dev/)
+- [Fundamental Concurrency Problems and Solutions](https://lukastymo.com/posts/022-concurrency-basic-synchronization/)
 - [Synchronisation and Concurrent Access in Cats Effect 3 Part 7](https://yadukrishnan.live/synchronisation-and-concurrent-access-in-cats-effect-3-part-7)
 
 [doc]: https://typelevel.org/cats-effect/docs/concepts

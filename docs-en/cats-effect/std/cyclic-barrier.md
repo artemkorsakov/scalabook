@@ -275,6 +275,7 @@ It is indispensable in algorithms where each round depends on all participants c
 
 - [Cats effect documentation][doc]
 - [Cats effect Cyclic Barrier](https://typelevel.org/cats-effect/docs/std/cyclic-barrier)
+- [Fundamental Concurrency Problems and Solutions](https://lukastymo.com/posts/022-concurrency-basic-synchronization/)
 - [Synchronisation and Concurrent Access in Cats Effect 3 Part 7](https://yadukrishnan.live/synchronisation-and-concurrent-access-in-cats-effect-3-part-7)
 
 [doc]: https://typelevel.org/cats-effect/docs/concepts

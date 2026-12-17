@@ -270,5 +270,6 @@ Paired with `Resource`, it provides an idiomatic way to manage locks that is res
 
 - [Cats effect documentation][doc]
 - [Cats effect Mutex](https://typelevel.org/cats-effect/docs/std/mutex)
+- [Fundamental Concurrency Problems and Solutions](https://lukastymo.com/posts/022-concurrency-basic-synchronization/)
 
 [doc]: https://typelevel.org/cats-effect/docs/concepts

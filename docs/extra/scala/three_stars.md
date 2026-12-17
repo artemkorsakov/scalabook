@@ -70,6 +70,7 @@ _(раздел пока пуст)_
 | [**Объяснение direct-style эффектов**](https://habr.com/ru/articles/1059768/)                                     |  Scala 3  | 🇷🇺 RU   | 2026   |                |
 | [**Особенности сред исполнения эффектов в Scala**](https://habr.com/ru/companies/tbank/articles/736056)           |  Scala 3  | 🇷🇺 RU   | 2023   |                |
 | [**The Effect Pattern and Effect Systems in Scala**](https://rockthejvm.com/articles/the-effect-pattern)          |  Scala 3  | 🇬🇧 EN   | 2025   |                |
+| [**Возвращаясь к Неразмеченным Конечным Интерпретаторам с Dotty**](https://habr.com/ru/articles/325874/)          |  Scala 2  | 🇷🇺 RU   | 2017   |                |
 | [**Stackless Function Composition**](https://mpilquist.github.io/blog/2017/03/11/stackless-function-composition/) |  Scala 2  | 🇬🇧 EN   | 2017   |                |
 
 ## 🎥 Видео

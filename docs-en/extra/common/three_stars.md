@@ -49,10 +49,17 @@ _(section is empty)_
 - Alphabetically within categories
 @:@
 
-| Name                                                                                                                                               | 🌐 Lang | 📅 Year | 💬 Comment        |
-|------------------------------------------------------------------------------------------------------------------------------------------------------|:-------:|---------|--------------------|
-| [**Type Theory**](https://habr.com/ru/articles/758542/)                                                                                              | 🇷🇺 RU  | 2023    |                    |
-| [**Data, Objects, and How We're Railroaded into Poor Design**](https://www.tedinski.com/2018/01/23/data-objects-and-being-railroaded-into-misdesign.html) | 🇬🇧 EN  | 2018    |                    |
+| Название                                                                                                                                                   | 🌐 Язык | 📅 Год | 💬 Комментарий   |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------| :-----: |--------|------------------|
+| [**Теория типов**](https://habr.com/ru/articles/758542/)                                                                                                   |  🇷🇺 RU  | 2023   |                  |
+| [**Дизайн и архитектура в ФП. Введение и Часть 1**](https://habr.com/ru/articles/211871/)                                                                  |  🇷🇺 RU  | 2014   |                  |
+| [**Дизайн и архитектура в ФП. Часть 2**](https://habr.com/ru/articles/215161/)                                                                             |  🇷🇺 RU  | 2014   |                  |
+| [**Дизайн и архитектура в ФП. Часть 3**](https://habr.com/ru/articles/222015/)                                                                             |  🇷🇺 RU  | 2014   |                  |
+| [**Сравнение моделей конкурентности JVM языков: Треды, Пулы и Structured Concurrency**](https://habr.com/ru/articles/1033894/)                             |  🇷🇺 RU  | 2026   |                  |
+| [**Сравнение моделей конкурентности JVM языков: Kotlin coroutines, ZIO runtime и Clojure**](https://habr.com/ru/articles/1034938/)                         |  🇷🇺 RU  | 2026   |                  |
+| [**Сравнение моделей конкурентности JVM языков: Нужен ли еще ThreadPool после coroutines, ZIO и Virtual Threads?**](https://habr.com/ru/articles/1035740/) |  🇷🇺 RU  | 2026   |                  |
+| [**Data, objects, and how we're railroaded into poor design**](https://www.tedinski.com/2018/01/23/data-objects-and-being-railroaded-into-misdesign.html)  |  🇬🇧 EN  | 2018   |                  |
+| [**Beautiful Concurrency - Simon Peyton Jones**](https://www.schoolofhaskell.com/school/advanced-haskell/beautiful-concurrency)                            |  🇬🇧 EN  | 2007   |                  |
 
 ## 🎥 Videos
 

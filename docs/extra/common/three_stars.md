@@ -59,7 +59,7 @@ _(раздел пока пуст)_
 | [**Сравнение моделей конкурентности JVM языков: Kotlin coroutines, ZIO runtime и Clojure**](https://habr.com/ru/articles/1034938/)                         |  🇷🇺 RU  | 2026   |                  |
 | [**Сравнение моделей конкурентности JVM языков: Нужен ли еще ThreadPool после coroutines, ZIO и Virtual Threads?**](https://habr.com/ru/articles/1035740/) |  🇷🇺 RU  | 2026   |                  |
 | [**Data, objects, and how we're railroaded into poor design**](https://www.tedinski.com/2018/01/23/data-objects-and-being-railroaded-into-misdesign.html)  |  🇬🇧 EN  | 2018   |                  |
-
+| [**Beautiful Concurrency - Simon Peyton Jones**](https://www.schoolofhaskell.com/school/advanced-haskell/beautiful-concurrency)                            |  🇬🇧 EN  | 2007   |                  |
 
 ## 🎥 Видео
 

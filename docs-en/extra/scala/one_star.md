@@ -164,6 +164,7 @@
 | [**Scala Tips**](https://www.youtube.com/playlist?list=PLmtsMNDRU0Bzj7INIrLugi3a_WClwQuiS)                                                        |  Scala 3   |    🇬🇧 EN    | 2023    | Rock the JVM (плейлист) |
 | [**Scala's Role in PL Ecosystem**](https://www.youtube.com/watch?v=7mTNZeiIK7E)                                                                   |  Scala 3   |    🇬🇧 EN    | 2023    | Martin Odersky          |
 | [**The Best Scala Libraries I Use in Every Project**](https://www.youtube.com/watch?v=ZymD5NuOwdA)                                                |  Scala 3   |    🇬🇧 EN    | 2023    | DevInsideYou            |
+| [**What's new in Scala 3: Implicits!**](https://www.youtube.com/watch?v=TdwkzNq2gY0)                                                              |  Scala 3   |    🇬🇧 EN    | 2021    |                         |
 | [**Basics of Object-Orientation**](https://www.youtube.com/watch?v=ILk_WBYsqec&list=PLF6CAC63C615DB881)                                           |  Scala 2   |    🇬🇧 EN    | 2013    | Mark Lewis (плейлист)   |
 | [**Data Juggling**](https://www.youtube.com/watch?v=ezz0BpEHEQY&list=PLJGDHERh23x9Wzcbc7j9ZDl03tKQF5QDN&index=1)                                  |  Scala 2   |    🇬🇧 EN    | 2020    | DevInsideYou (плейлист) |
 | [**Intro to Programming with Scala**](https://www.youtube.com/watch?v=V-wKBH-gUeo&list=PLLMXbkbDbVt9z5dcm7uRgG3Fhw3u9LKoF)                        |  Scala 2   |    🇬🇧 EN    | 2015    | (плейлист)              |

@@ -524,6 +524,7 @@ Yes, and do not be afraid to relax constraints later!
     - [Defusing the configuration time bomb with PureConfig and Refined - Leif Wickland](https://www.youtube.com/watch?v=NjqRi-cF3-g)
     - [Enhancing the type system with Refined Types - Juliano Alves](https://www.youtube.com/watch?v=Fx8WXcAZWuk)
     - [How to Build a Functional API - Julien Truffaut](https://www.youtube.com/watch?v=__zuECMFCRc)
+    - [Get more clarity with opaque types in Scala 3 by Magda Stożek (Scalar Conference 2023)](https://www.youtube.com/watch?v=b2_8WssfNiA)
     - [Getting Started with #refined - DevInsideYou](https://www.youtube.com/watch?v=aZsmapo1afQ)
     - [Let The Compiler Help You: How To Make The Most Of Scala's Typesystem - Markus Hauck](https://www.youtube.com/watch?v=hhXPeuJohM4)
     - [Literal types, what are they good for? - Tamer Abdulradi](https://slideslive.com/38907881/literal-types-what-they-are-good-for)

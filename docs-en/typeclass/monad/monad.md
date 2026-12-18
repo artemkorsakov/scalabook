@@ -795,6 +795,7 @@ A more detailed discussion of `tailRecM` can be found in the section ["What is t
 - [Monads are Elephants Part 3](https://james-iry.blogspot.com/2007/10/monads-are-elephants-part-3.html)
 - [Monads are Elephants Part 4](https://james-iry.blogspot.com/2007/11/monads-are-elephants-part-4.html)
 - [Monads in Scala](https://www.baeldung.com/scala/monads)
+- [Monads in Scala 3 for the Genius](https://justinhj.github.io/2021/02/02/monads-in-scala-3-for-the-genius.html)
 - [ObserveFunctorMonad](https://blog.tmorris.net/posts/observefunctormonad/index.html)
 - [Of Algebirds, Monoids, Monads, and other Bestiary for Large-Scale Data Analytics](https://www.michael-noll.com/blog/2013/12/02/twitter-algebird-monoid-monad-for-large-scala-data-analytics/#monads)
 - [Scala with Cats](https://scalawithcats.com/dist/scala-with-cats.html#sec:monads)

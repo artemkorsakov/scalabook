@@ -230,5 +230,6 @@ $ sbt
 - [Spire home page][home]
 - [An Intro to Generic Numeric Programming with Spire](https://typelevel.org/blog/2013/07/07/generic-numeric-programming.html)
 - [How to use Spire's Ops macros in your own project](https://typelevel.org/blog/2013/10/13/spires-ops-macros.html)
+- [Law Enforcement using Discipline](https://typelevel.org/blog/discipline.html)
 
 [home]: https://typelevel.org/spire/

@@ -434,4 +434,4 @@ class CheckoutService[F[_]: Monad](
 - [Volpe Gabriel - Practical FP in Scala](https://leanpub.com/pfp-scala)
 
 [sample]: https://gitverse.ru/scalabook/fp
-[kiselyov]: http://okmij.org/ftp/tagless-final/index.html
+[kiselyov]: https://okmij.org/ftp/tagless-final/index.html

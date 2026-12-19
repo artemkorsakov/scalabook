@@ -431,6 +431,7 @@ class CheckoutService[F[_]: Monad](
 - [Tagless Final - Abdelrahman Ibrahim](https://medium.com/@aibrahimblog/tagless-final-e2407c20a0f8)
 - [Tagless Final - DevInsideYou](https://www.youtube.com/playlist?list=PLJGDHERh23x-3_T3Dua6Fwp4KlG0J25DI)
 - [Tagless Final - Rock the JVM](https://www.youtube.com/watch?v=m3Qh-MmWpbM)
+- [The Death of Tagless Final by John A. De Goes](https://www.youtube.com/watch?v=p98W4bUtbO8)
 - [Volpe Gabriel - Practical FP in Scala](https://leanpub.com/pfp-scala)
 
 [sample]: https://gitverse.ru/scalabook/fp

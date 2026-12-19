@@ -120,12 +120,14 @@
 - Alphabetically within categories
 @:@
 
-| Name                                                                                                           | 📺 Version | 🌐 Language | 📅 Year | 💬 Comment            |
-|----------------------------------------------------------------------------------------------------------------|:----------:|:-----------:|---------|-----------------------|
-| [**Process — Akhtyam Sakayev, Auto.ru, FScala 2024**](https://vkvideo.ru/video-226874299_456239077)            | Scala      | 🇷🇺 RU  | 2024    | Streams               |
-| [**Modern FP with Tagless Final**](https://www.youtube.com/watch?v=sWEtnq0ReZA)                                | Scala      | 🇷🇺 RU  | 2023    | 🏷️ Tagless Final    |
-| [**Direct Style Scala**](https://www.youtube.com/watch?v=0Fm0y4K4YO8)                                          | Scala 3    | 🇬🇧 EN  | 2023    | 🚀 Scalar Conf        |
-| [**Scala 3 Type System**](https://www.youtube.com/watch?v=vuTFg5g_f6w)                                         | Scala 3    | 🇬🇧 EN  | 2023    | 🧮 Type system        |
-| [**Oh, What a Contextual World of Scala**](https://www.youtube.com/watch?v=fR0hj-Lz1Vc)                        | Scala 2    | 🇷🇺 RU  | 2023    | 🧠 Contexts           |
-| [**Functional Structures**](https://www.youtube.com/playlist?list=PLFrwDVdSrYE6dy14XCmUtRAJuhCxuzJp0)        | Scala 2    | 🇬🇧 EN  | 2015    | λ FP                  |
-| [**Simplcity: foundations and applications of implicit function types**](https://dl.acm.org/doi/10.1145/3158130) | Scala 2    | 🇬🇧 EN  | 2018    | 🧮 Type system        |
+| Name                                                                                                                                            | 📺 Version | 🌐 Language | 📅 Year | 💬 Comment       |
+| ----------------------------------------------------------------------------------------------------------------------------------------------- | :--------: | :---------: | ------- | ---------------- |
+| [**Процесс - Ахтям Сакаев, Авто.ру, FScala 2024**](https://vkvideo.ru/video-226874299_456239077)                                                |   Scala    |    🇷🇺 RU    | 2024    | Streams          |
+| [**Современное ФП с Tagless Final**](https://www.youtube.com/watch?v=sWEtnq0ReZA)                                                               |   Scala    |    🇷🇺 RU    | 2023    | 🏷️ Tagless Final |
+| [**Direct Style Scala**](https://www.youtube.com/watch?v=0Fm0y4K4YO8)                                                                           |  Scala 3   |    🇬🇧 EN    | 2023    | 🚀 Scalar Conf   |
+| [**Durable Event-sourced Workflow Monad... Seriously! by Wojtek Pituła (Scalar Conference 2025)**](https://www.youtube.com/watch?v=2-WUxH7vVsw) |  Scala 3   |    🇬🇧 EN    | 2025    | 🚀 Scalar Conf   |
+| [**Functional event-driven architecture by Gabriel Volpe (Scalar Conference 2023)**](https://www.youtube.com/watch?v=s2VgqF-aMPA)               |  Scala 3   |    🇬🇧 EN    | 2023    | 🚀 Scalar Conf   |
+| [**Scala 3 Type System**](https://www.youtube.com/watch?v=vuTFg5g_f6w)                                                                          |  Scala 3   |    🇬🇧 EN    | 2023    | 🧮 Система типов |
+| [**О дивный контекстный мир Scala**](https://www.youtube.com/watch?v=fR0hj-Lz1Vc)                                                               |  Scala 2   |    🇷🇺 RU    | 2023    | 🧠 Контексты     |
+| [**Functional Structures**](https://www.youtube.com/playlist?list=PLFrwDVdSrYE6dy14XCmUtRAJuhCxuzJp0)                                           |  Scala 2   |    🇬🇧 EN    | 2015    | λ ФП             |
+| [**Simplicitly: foundations and applications of implicit function types**](https://dl.acm.org/doi/10.1145/3158130)                              |  Scala 2   |    🇬🇧 EN    | 2018    | 🧮 Система типов |

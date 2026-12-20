@@ -120,18 +120,20 @@
 - Alphabetically within categories
 @:@
 
-| Name                                                                                                                                            | 📺 Version | 🌐 Language | 📅 Year | 💬 Comment       |
-|-------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:-----------:|---------|------------------|
-| [**Процесс - Ахтям Сакаев, Авто.ру, FScala 2024**](https://vkvideo.ru/video-226874299_456239077)                                                |   Scala    |    🇷🇺 RU    | 2024    | Streams          |
-| [**Современное ФП с Tagless Final**](https://www.youtube.com/watch?v=sWEtnq0ReZA)                                                               |   Scala    |    🇷🇺 RU    | 2023    | 🏷️ Tagless Final |
-| [**Breaking framework chains with vanilla Scala**](https://www.youtube.com/watch?v=U67BAeH3cxo)                                                 |  Scala 3   |    🇬🇧 EN    | 2023    |                  |
-| [**Direct Style Scala**](https://www.youtube.com/watch?v=0Fm0y4K4YO8)                                                                           |  Scala 3   |    🇬🇧 EN    | 2023    | 🚀 Scalar Conf   |
-| [**Durable Event-sourced Workflow Monad... Seriously! by Wojtek Pituła (Scalar Conference 2025)**](https://www.youtube.com/watch?v=2-WUxH7vVsw) |  Scala 3   |    🇬🇧 EN    | 2025    | 🚀 Scalar Conf   |
-| [**Functional event-driven architecture by Gabriel Volpe (Scalar Conference 2023)**](https://www.youtube.com/watch?v=s2VgqF-aMPA)               |  Scala 3   |    🇬🇧 EN    | 2023    | 🚀 Scalar Conf   |
-| [**Scala 3 Type System**](https://www.youtube.com/watch?v=vuTFg5g_f6w)                                                                          |  Scala 3   |    🇬🇧 EN    | 2023    | 🧮 Система типов |
-| [**Slow-Auto, Inconvenient-Semi: escaping false dichotomy with sanely-automatic derivation**](https://www.youtube.com/watch?v=M54ux51H6Fo)      |  Scala 3   |    🇬🇧 EN    | 2025    | 🚀 Scalar Conf   |
-| [**О дивный контекстный мир Scala**](https://www.youtube.com/watch?v=fR0hj-Lz1Vc)                                                               |  Scala 2   |    🇷🇺 RU    | 2023    | 🧠 Контексты     |
-| [**A Tour of Functional Type Classes via Scodec and Simulacrum by Michael Pilquist**](https://www.youtube.com/watch?v=CtyzSZ3Z5_w)              |  Scala 2   |    🇬🇧 EN    | 2015    |                  |
-| [**Functional Structures**](https://www.youtube.com/playlist?list=PLFrwDVdSrYE6dy14XCmUtRAJuhCxuzJp0)                                           |  Scala 2   |    🇬🇧 EN    | 2015    | λ ФП             |
-| [**Pure Functional Database Programming with Fixpoint Types—Rob Norris**](https://www.youtube.com/watch?v=7xSfLPD6tiQ)                          |  Scala 2   |    🇬🇧 EN    | 2016    |                  |
-| [**Simplicitly: foundations and applications of implicit function types**](https://dl.acm.org/doi/10.1145/3158130)                              |  Scala 2   |    🇬🇧 EN    | 2018    | 🧮 Система типов |
+| Name                                                                                                                                            | 📺 Version | 🌐 Language | 📅 Year | 💬 Comment         |
+|-------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:-----------:|---------|--------------------|
+| [**Процесс - Ахтям Сакаев, Авто.ру, FScala 2024**](https://vkvideo.ru/video-226874299_456239077)                                                |   Scala    |    🇷🇺 RU    | 2024    | Streams            |
+| [**Современное ФП с Tagless Final**](https://www.youtube.com/watch?v=sWEtnq0ReZA)                                                               |   Scala    |    🇷🇺 RU    | 2023    | 🏷️ Tagless Final   |
+| [**Scala под капотом - Роман Гребенников**](https://www.youtube.com/watch?v=M7ptT_yY97U)                                                        |   Scala    |    🇷🇺 RU    | 2015    | Производительность |
+| [**Breaking framework chains with vanilla Scala**](https://www.youtube.com/watch?v=U67BAeH3cxo)                                                 |  Scala 3   |    🇬🇧 EN    | 2023    |                    |
+| [**Direct Style Scala**](https://www.youtube.com/watch?v=0Fm0y4K4YO8)                                                                           |  Scala 3   |    🇬🇧 EN    | 2023    | 🚀 Scalar Conf     |
+| [**Durable Event-sourced Workflow Monad... Seriously! by Wojtek Pituła (Scalar Conference 2025)**](https://www.youtube.com/watch?v=2-WUxH7vVsw) |  Scala 3   |    🇬🇧 EN    | 2025    | 🚀 Scalar Conf     |
+| [**Functional event-driven architecture by Gabriel Volpe (Scalar Conference 2023)**](https://www.youtube.com/watch?v=s2VgqF-aMPA)               |  Scala 3   |    🇬🇧 EN    | 2023    | 🚀 Scalar Conf     |
+| [**Scala 3 Type System**](https://www.youtube.com/watch?v=vuTFg5g_f6w)                                                                          |  Scala 3   |    🇬🇧 EN    | 2023    | 🧮 Система типов   |
+| [**Slow-Auto, Inconvenient-Semi: escaping false dichotomy with sanely-automatic derivation**](https://www.youtube.com/watch?v=M54ux51H6Fo)      |  Scala 3   |    🇬🇧 EN    | 2025    | 🚀 Scalar Conf     |
+| [**О дивный контекстный мир Scala**](https://www.youtube.com/watch?v=fR0hj-Lz1Vc)                                                               |  Scala 2   |    🇷🇺 RU    | 2023    | 🧠 Контексты       |
+| [**A Tour of Functional Type Classes via Scodec and Simulacrum by Michael Pilquist**](https://www.youtube.com/watch?v=CtyzSZ3Z5_w)              |  Scala 2   |    🇬🇧 EN    | 2015    |                    |
+| [**From Simulacrum to Typeclassic - Michael Pilquist**](https://www.youtube.com/watch?v=Crc2RHWrcLI)                                            |  Scala 2   |    🇬🇧 EN    | 2015    |                    |
+| [**Functional Structures**](https://www.youtube.com/playlist?list=PLFrwDVdSrYE6dy14XCmUtRAJuhCxuzJp0)                                           |  Scala 2   |    🇬🇧 EN    | 2015    | λ ФП               |
+| [**Pure Functional Database Programming with Fixpoint Types—Rob Norris**](https://www.youtube.com/watch?v=7xSfLPD6tiQ)                          |  Scala 2   |    🇬🇧 EN    | 2016    |                    |
+| [**Simplicitly: foundations and applications of implicit function types**](https://dl.acm.org/doi/10.1145/3158130)                              |  Scala 2   |    🇬🇧 EN    | 2018    | 🧮 Система типов   |

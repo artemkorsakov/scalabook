@@ -231,6 +231,7 @@ Cats Effect offers an expressive and safe way to build parallel systems in Scala
 - [Retrying Cats Effect Failures With Ease](https://yadukrishnan.live/retrying-cats-effect-failures-with-ease)
 - [The Case For Effect Systems by Daniel Spiewak](https://www.youtube.com/watch?v=qgfCmQ-2tW0)
 - [The Future of Typelevel Concurrency (Michael Pilquist)](https://www.youtube.com/watch?v=J_9DjHMCPKM)
+- [The Making of an IO - Daniel Spiewak](https://www.youtube.com/watch?v=g_jP47HFpWA)
 - [Traversing Cats Effect IOs Part-3](https://yadukrishnan.live/traversing-cats-effect-ios-part-3)
 - [Typelevel by Rock the Code](https://www.youtube.com/playlist?list=PLmtsMNDRU0ByzHzqLdoaeuKntdwCCB1d3)
 

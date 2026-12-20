@@ -159,6 +159,7 @@
 | [**A Tour of Scala 3**](https://www.youtube.com/watch?v=_Rnrx2lo9cw)                                                                              |  Scala 3  |  🇬🇧 EN  | 2023   | Martin Odersky          |
 | [**Have we found the holy enum? by Jacek Kunicki (Scalar Conference 2023)**](https://www.youtube.com/watch?v=YlVVhLvN71Y)                         |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
 | [**How does Incremental Compilation Work with Scala 3 by Jamie Thompson (Scala Days 2023 Seattle)**](https://www.youtube.com/watch?v=1uuFxEAiPuQ) |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
+| [**Making sense of initialization order in Scala by Dmytro Petrashko at Scalar Conf 2016**](https://www.youtube.com/watch?v=hYvr0NtSyXI)          |   Scala   |  🇬🇧 EN  | 2016   |                         |
 | [**Mill, Scala at Scale, Conference Touring and Moving Up the Stack by Haoyi Li**](https://www.youtube.com/watch?v=a-uME7QBlxg)                   |  Scala 3  |  🇬🇧 EN  | 2025   | Rock the JVM            |
 | [**Property-Based Testing**](https://www.youtube.com/watch?v=FS_VJOQfogc)                                                                         |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
 | [**Say goodbye to implicits contextual abstractions in Scala 3 - Magda Stożek**](https://www.youtube.com/watch?v=WZBuelv_cxQ)                     |  Scala 3  |  🇬🇧 EN  | 2022   |                         |
@@ -173,11 +174,13 @@
 | [**SF Scala: Lucas Kuczera Interview**](https://www.youtube.com/watch?v=_VMDH3qldiU)                                                              |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
 | [**The Best Scala Libraries I Use in Every Project**](https://www.youtube.com/watch?v=ZymD5NuOwdA)                                                |  Scala 3  |  🇬🇧 EN  | 2023   | DevInsideYou            |
 | [**What's new in Scala 3: Implicits!**](https://www.youtube.com/watch?v=TdwkzNq2gY0)                                                              |  Scala 3  |  🇬🇧 EN  | 2021   |                         |
+| [**Where Are the Scala Frameworks? Functional Scala 2024 talk**](https://www.youtube.com/watch?v=kspYDoJWn4I)                                     |  Scala 3  |  🇬🇧 EN  | 2024   |                         |
 | [**Working with Dotty (ING Scala Meetup)**](https://www.youtube.com/watch?v=qqqfImDtduE)                                                          |  Scala 3  |  🇬🇧 EN  | 2021   |                         |
 | [**Basics of Object-Orientation**](https://www.youtube.com/watch?v=ILk_WBYsqec&list=PLF6CAC63C615DB881)                                           |  Scala 2  |  🇬🇧 EN  | 2013   | Mark Lewis (плейлист)   |
 | [**Data Juggling**](https://www.youtube.com/watch?v=ezz0BpEHEQY&list=PLJGDHERh23x9Wzcbc7j9ZDl03tKQF5QDN&index=1)                                  |  Scala 2  |  🇬🇧 EN  | 2020   | DevInsideYou (плейлист) |
 | [**Intro to Programming with Scala**](https://www.youtube.com/watch?v=V-wKBH-gUeo&list=PLLMXbkbDbVt9z5dcm7uRgG3Fhw3u9LKoF)                        |  Scala 2  |  🇬🇧 EN  | 2015   | (плейлист)              |
 | [**Language-Agnostic Tips**](https://www.youtube.com/watch?v=0wmcCdoExbM&list=PLmtsMNDRU0ByxKWa4h2LMn9oXyeDEJbnC)                                 |  Scala 2  |  🇬🇧 EN  | 2021   | Rock the JVM (плейлист) |
+| [**Object-Orientation, Abstraction, and Data Structures Using Scala**](https://www.youtube.com/playlist?list=PLLMXbkbDbVt8JLumqKj-3BlHmEXPIfR42)  |  Scala 2  |  🇬🇧 EN  | 2017   | Mark Lewis (плейлист)   |
 | [**Scala at Light Speed**](https://www.youtube.com/playlist?list=PLmtsMNDRU0BxryRX4wiwrTZ661xcp6VPM)                                              |  Scala 2  |  🇬🇧 EN  | 2020   | Rock the JVM (плейлист) |
 | [**Scala Collections**](https://www.youtube.com/playlist?list=PLJGDHERh23x-4bTASKbtwhhAuP6rYQJqE)                                                 |  Scala 2  |  🇬🇧 EN  | 2020   | DevInsideYou (плейлист) |
 | [**Scala Variables**](https://www.youtube.com/watch?v=dhe1T_ttPTI&list=PLmtsMNDRU0By6XxGZIcynXYi5RaZtaZC1)                                        |  Scala 2  |  🇬🇧 EN  | 2020   | Rock the JVM (плейлист) |

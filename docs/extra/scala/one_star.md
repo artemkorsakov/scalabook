@@ -159,12 +159,14 @@
 | [**A Tour of Scala 3**](https://www.youtube.com/watch?v=_Rnrx2lo9cw)                                                                              |  Scala 3  |  🇬🇧 EN  | 2023   | Martin Odersky          |
 | [**Have we found the holy enum? by Jacek Kunicki (Scalar Conference 2023)**](https://www.youtube.com/watch?v=YlVVhLvN71Y)                         |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
 | [**How does Incremental Compilation Work with Scala 3 by Jamie Thompson (Scala Days 2023 Seattle)**](https://www.youtube.com/watch?v=1uuFxEAiPuQ) |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
+| [**Mill, Scala at Scale, Conference Touring and Moving Up the Stack by Haoyi Li**](https://www.youtube.com/watch?v=a-uME7QBlxg)                   |  Scala 3  |  🇬🇧 EN  | 2025   | Rock the JVM            |
 | [**Property-Based Testing**](https://www.youtube.com/watch?v=FS_VJOQfogc)                                                                         |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
 | [**Say goodbye to implicits contextual abstractions in Scala 3 - Magda Stożek**](https://www.youtube.com/watch?v=WZBuelv_cxQ)                     |  Scala 3  |  🇬🇧 EN  | 2022   |                         |
 | [**Scala 3**](https://www.youtube.com/watch?v=orTmm6OMaLw&list=PLmtsMNDRU0BwsVUbhsH2HMqDMPNhQ0HPc)                                                |  Scala 3  |  🇬🇧 EN  | 2020   | Rock the JVM (плейлист) |
 | [**Scala 3, Type Inference and You! by Guillaume Martres**](https://www.youtube.com/watch?v=lMvOykNQ4zs)                                          |  Scala 3  |  🇬🇧 EN  | 2019   |                         |
 | [**Scala Beyond 3.0**](https://www.youtube.com/watch?v=NXTjnowBx-c)                                                                               |  Scala 3  |  🇬🇧 EN  | 2021   | Martin Odersky          |
 | [**Scala functional programming**](https://www.youtube.com/watch?v=J01u_Dmrx5U&list=PL-G8WBFTPSVpCcFq6O7czfx9m9T21Cz24&index=1)                   |  Scala 3  |  🇬🇧 EN  | 2020   |                         |
+| [**Scala Implicits Revisited • Martin Odersky • YOW! 2020**](https://www.youtube.com/watch?v=dr0PUXQhg3M)                                         |  Scala 3  |  🇬🇧 EN  | 2020   |                         |
 | [**Scala project from scratch**](https://www.youtube.com/watch?v=EIE-6gx_qi0)                                                                     |  Scala 3  |  🇬🇧 EN  | 2021   |                         |
 | [**Scala Tips**](https://www.youtube.com/playlist?list=PLmtsMNDRU0Bzj7INIrLugi3a_WClwQuiS)                                                        |  Scala 3  |  🇬🇧 EN  | 2023   | Rock the JVM (плейлист) |
 | [**Scala's Role in PL Ecosystem**](https://www.youtube.com/watch?v=7mTNZeiIK7E)                                                                   |  Scala 3  |  🇬🇧 EN  | 2023   | Martin Odersky          |

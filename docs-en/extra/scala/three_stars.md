@@ -56,22 +56,22 @@ _(section is empty)_
 - Alphabetically within categories
 @:@
 
-| Название                                                                                                          | 📖 Версия | 🌐 Язык | 📅 Год | 💬 Комментарий |
-|-------------------------------------------------------------------------------------------------------------------|:---------:|:-------:|--------|----------------|
-| [**Жизнь, смерть и управление ресурсами в Scala**](https://habr.com/ru/companies/kryptonite/articles/842332)      |  Scala 3  | 🇷🇺 RU   | 2024   |                |
-| [**Категории типов. Часть 1. Hom-типы**](https://habr.com/ru/articles/929144/)                                    |  Scala 3  | 🇷🇺 RU   | 2026   |                |
-| [**Категории типов. Часть 2. Функторы**](https://habr.com/ru/articles/933016/)                                    |  Scala 3  | 🇷🇺 RU   | 2026   |                |
-| [**Категории типов. Часть 3. Естественные преобразования**](https://habr.com/ru/articles/951574/)                 |  Scala 3  | 🇷🇺 RU   | 2026   |                |
-| [**Категории типов. Часть 4. Монады**](https://habr.com/ru/articles/957848/)                                      |  Scala 3  | 🇷🇺 RU   | 2026   |                |
-| [**Категории типов. Часть 5. Пределы и сопряжения функторов**](https://habr.com/ru/articles/970762/)              |  Scala 3  | 🇷🇺 RU   | 2026   |                |
-| [**Обобщённые типы. Часть 1/3. Полиморфные типы высокого рода**](https://habr.com/ru/articles/807467/)            |  Scala 3  | 🇷🇺 RU   | 2024   |                |
-| [**Обобщённые типы. Часть 2/3. Классы типов и контейнеры**](https://habr.com/ru/articles/807485/)                 |  Scala 3  | 🇷🇺 RU   | 2024   |                |
-| [**Обобщённые типы. Часть 3/3. Применение контейнерных типов**](https://habr.com/ru/articles/807495/)             |  Scala 3  | 🇷🇺 RU   | 2024   |                |
-| [**Объяснение direct-style эффектов**](https://habr.com/ru/articles/1059768/)                                     |  Scala 3  | 🇷🇺 RU   | 2026   |                |
-| [**Особенности сред исполнения эффектов в Scala**](https://habr.com/ru/companies/tbank/articles/736056)           |  Scala 3  | 🇷🇺 RU   | 2023   |                |
-| [**The Effect Pattern and Effect Systems in Scala**](https://rockthejvm.com/articles/the-effect-pattern)          |  Scala 3  | 🇬🇧 EN   | 2025   |                |
-| [**Возвращаясь к Неразмеченным Конечным Интерпретаторам с Dotty**](https://habr.com/ru/articles/325874/)          |  Scala 2  | 🇷🇺 RU   | 2017   |                |
-| [**Stackless Function Composition**](https://mpilquist.github.io/blog/2017/03/11/stackless-function-composition/) |  Scala 2  | 🇬🇧 EN   | 2017   |                |
+| Name                                                                                                              | 📖 Version | 🌐 Lang | 📅 Year | 💬 Comment |
+|-------------------------------------------------------------------------------------------------------------------|:----------:|:-------:|---------|------------|
+| [**Жизнь, смерть и управление ресурсами в Scala**](https://habr.com/ru/companies/kryptonite/articles/842332)      |  Scala 3   |  🇷🇺 RU  | 2024    |            |
+| [**Категории типов. Часть 1. Hom-типы**](https://habr.com/ru/articles/929144/)                                    |  Scala 3   |  🇷🇺 RU  | 2026    |            |
+| [**Категории типов. Часть 2. Функторы**](https://habr.com/ru/articles/933016/)                                    |  Scala 3   |  🇷🇺 RU  | 2026    |            |
+| [**Категории типов. Часть 3. Естественные преобразования**](https://habr.com/ru/articles/951574/)                 |  Scala 3   |  🇷🇺 RU  | 2026    |            |
+| [**Категории типов. Часть 4. Монады**](https://habr.com/ru/articles/957848/)                                      |  Scala 3   |  🇷🇺 RU  | 2026    |            |
+| [**Категории типов. Часть 5. Пределы и сопряжения функторов**](https://habr.com/ru/articles/970762/)              |  Scala 3   |  🇷🇺 RU  | 2026    |            |
+| [**Обобщённые типы. Часть 1/3. Полиморфные типы высокого рода**](https://habr.com/ru/articles/807467/)            |  Scala 3   |  🇷🇺 RU  | 2024    |            |
+| [**Обобщённые типы. Часть 2/3. Классы типов и контейнеры**](https://habr.com/ru/articles/807485/)                 |  Scala 3   |  🇷🇺 RU  | 2024    |            |
+| [**Обобщённые типы. Часть 3/3. Применение контейнерных типов**](https://habr.com/ru/articles/807495/)             |  Scala 3   |  🇷🇺 RU  | 2024    |            |
+| [**Объяснение direct-style эффектов**](https://habr.com/ru/articles/1059768/)                                     |  Scala 3   |  🇷🇺 RU  | 2026    |            |
+| [**Особенности сред исполнения эффектов в Scala**](https://habr.com/ru/companies/tbank/articles/736056)           |  Scala 3   |  🇷🇺 RU  | 2023    |            |
+| [**The Effect Pattern and Effect Systems in Scala**](https://rockthejvm.com/articles/the-effect-pattern)          |  Scala 3   |  🇬🇧 EN  | 2025    |            |
+| [**Возвращаясь к Неразмеченным Конечным Интерпретаторам с Dotty**](https://habr.com/ru/articles/325874/)          |  Scala 2   |  🇷🇺 RU  | 2017    |            |
+| [**Stackless Function Composition**](https://mpilquist.github.io/blog/2017/03/11/stackless-function-composition/) |  Scala 2   |  🇬🇧 EN  | 2017    |            |
 
 ## 🎥 Videos
 
@@ -85,4 +85,6 @@ _(section is empty)_
 - Alphabetically within categories
 @:@
 
-_(section is empty)_
+| Name                                                                             | 📺 Version | 🌐 Language | 📅 Year | 💬 Comment |
+|----------------------------------------------------------------------------------|:----------:|:-----------:|---------|------------|
+| [**SF Scala by Guillaume Martres**](https://www.youtube.com/watch?v=wCFbYu7xEJA) |  Scala 3   |    🇬🇧 EN    | 2016    |            |

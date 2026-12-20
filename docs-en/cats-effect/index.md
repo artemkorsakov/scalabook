@@ -217,6 +217,7 @@ Cats Effect offers an expressive and safe way to build parallel systems in Scala
 - [Cats Effect 3 for Beginners Part-1](https://yadukrishnan.live/cats-effect-3-for-beginners-part-1)
 - [Cats Effect Fibers](https://blog.rockthejvm.com/cats-effect-fibers/)
 - [Cats Effect vs ZIO](https://softwaremill.com/cats-effect-vs-zio/)
+- [Cats Effect: The IO Monad for Scala by Gabriel Volpe](https://www.youtube.com/watch?v=8_TWM2t97r4)
 - [Common APIs: Cats Effect IO Part-2](https://yadukrishnan.live/common-apis-cats-effect-io-part-2)
 - [Concurrency in Cats Effect 3](https://typelevel.org/blog/concurrency-in-ce3.html)
 - [Concurrency In Scala with Cats-Effect](https://github.com/slouc/concurrency-in-scala-with-ce)

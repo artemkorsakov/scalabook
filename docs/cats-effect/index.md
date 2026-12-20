@@ -229,6 +229,7 @@ Cats Effect предлагает выразительный и безопасн�
 - [Lazy and Eager Computations in Cats using Eval](https://yadukrishnan.live/lazy-and-eager-computations-in-cats-using-eval)
 - [Retry Failing Tasks with Cats and Scala - Alexandru Nedelcu](https://alexn.org/blog/2020/08/03/on-error-retry-loop/)
 - [Retrying Cats Effect Failures With Ease](https://yadukrishnan.live/retrying-cats-effect-failures-with-ease)
+- [The Case For Effect Systems by Daniel Spiewak](https://www.youtube.com/watch?v=qgfCmQ-2tW0)
 - [The Future of Typelevel Concurrency (Michael Pilquist)](https://www.youtube.com/watch?v=J_9DjHMCPKM)
 - [Traversing Cats Effect IOs Part-3](https://yadukrishnan.live/traversing-cats-effect-ios-part-3)
 - [Typelevel by Rock the Code](https://www.youtube.com/playlist?list=PLmtsMNDRU0ByzHzqLdoaeuKntdwCCB1d3)

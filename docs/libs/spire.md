@@ -231,5 +231,6 @@ $ sbt
 - [An Intro to Generic Numeric Programming with Spire](https://typelevel.org/blog/2013/07/07/generic-numeric-programming.html)
 - [How to use Spire's Ops macros in your own project](https://typelevel.org/blog/2013/10/13/spires-ops-macros.html)
 - [Law Enforcement using Discipline](https://typelevel.org/blog/discipline.html)
+- [Life After Monoids](https://www.youtube.com/watch?v=xO9AoZNSOH4)
 
 [home]: https://typelevel.org/spire/

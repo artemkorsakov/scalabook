@@ -97,7 +97,7 @@
 @:@
 
 | Название                                                                                                                                                                 | 📖 Версия | 🌐 Язык | 📅 Год | 💬 Комментарий                            |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------: | :-----: | ------ | ----------------------------------------- |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------:|:-------:|--------|-------------------------------------------|
 | [**A Comprehensive Guide to Choosing the Best Scala Course**](https://blog.rockthejvm.com/best-scala-courses)                                                            |  Scala 3  |  🇬🇧 EN  | 2023   | Руководство по выбору курсов Scala        |
 | [**A simple tool to make illegal states unrepresentable**](https://www.yannmoisan.com/make-illegal-states-unrepresentable.html)                                          |   Scala   |  🇬🇧 EN  | 2025   | Шаблоны проектирования                    |
 | [**Beginner's guide to derivations in Scala**](https://blog.michalp.net/posts/scala/scala-derivations)                                                                   |  Scala 3  |  🇬🇧 EN  | 2023   | Введение в деривации                      |
@@ -112,6 +112,7 @@
 | [**Immutable Collections should be Your Default**](https://alexn.org/blog/2022/10/27/immutable-collections-your-default/)                                                |  Scala 3  |  🇬🇧 EN  | 2022   | О неизменяемых коллекциях                 |
 | [**In Scala 3, use 4 Spaces for Indentation**](https://alexn.org/blog/2023/11/08/in-scala-3-use-4-spaces-for-indentation/)                                               |  Scala 3  |  🇬🇧 EN  | 2023   | О форматировании кода                     |
 | [**Infix operator notation**](https://medium.com/scala-3/scala-3-infix-operator-notation-26bd7c13d0a3)                                                                   |  Scala 3  |  🇬🇧 EN  | 2023   | Об инфиксной нотации                      |
+| [**Introduction to Scala.js**](https://www.baeldung.com/scala/scala-js)                                                                                                  |   Scala   |  🇬🇧 EN  | 2024   | Scala.js                                  |
 | [**Learning Scala: Function Literals**](https://jamesward.com/2011/10/17/learning-scala-function-literals/)                                                              |   Scala   |  🇬🇧 EN  | 2011   | О функциональных литералах                |
 | [**Let's Talk About Scala 3 Indentation**](https://blog.rockthejvm.com/scala-3-indentation/)                                                                             |  Scala 3  |  🇬🇧 EN  | 2020   | Об отступах в Scala 3                     |
 | [**Principles of developing applications in Scala**](https://softwaremill.com/principles-of-developing-applications-in-scala/)                                           |  Scala 3  |  🇬🇧 EN  | 2023   | Принципы разработки                       |

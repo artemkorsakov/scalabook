@@ -94,6 +94,9 @@
 | [**TASTy File Format**](https://yadukrishnan.live/tasty-file-format-in-scala-3)                                                                        |  Scala 3   |  🇬🇧 EN  | 2022    | 🗄️ Formats • 🏗️ Compiler        |
 | [**Testing with Weaver**](https://blog.michal.pawlik.dev/posts/scala/weaver-localstack/)                                                               |  Scala 3   |  🇬🇧 EN  | 2023    | 🧪 Testing • ☁️ Localstack      |
 | [**Time Travel Testing**](https://blog.softwaremill.com/time-traveling-in-tests-with-cats-effect-b22084f6a89)                                          |  Scala 3   |  🇬🇧 EN  | 2020    | 🧪 Testing • ⏱️ Cats Effect      |
+| [**Unboxed union types in Scala via the Curry-Howard isomorphism**](https://milessabin.com/blog/2011/06/09/scala-union-types-curry-howard/)            |   Scala    |  🇬🇧 EN  | 2011    |                                 |
+| [**Understanding Match Types in Scala 3**](https://bishabosha.github.io/articles/effective-match-types.html)                                           |  Scala 3   |  🇬🇧 EN  | 2025    |                                 |
+| [**Работа с Aerospike на scala при помощи магии макросов**](https://habr.com/ru/companies/tbank/articles/317742/)                                      |  Scala 2   |  🇷🇺 RU  | 2016    |                                 |
 | [**Algebraic API Design - Types, Functions, Properties**](https://typelevel.org/blog/2019/02/06/algebraic-api-design.html)                             |  Scala 2   |  🇬🇧 EN  | 2019    |                                 |
 | [**Alternatives to GADTs in Scala**](https://pchiusano.github.io/2014-05-20/scala-gadts.html)                                                          |  Scala 2   |  🇬🇧 EN  | 2014    |                                 |
 | [**Compile-time dimensional analysis with Libra**](https://typelevel.org/blog/2017/06/13/libra.html)                                                   |  Scala 2   |  🇬🇧 EN  | 2017    |                                 |
@@ -131,6 +134,8 @@
 | [**Durable Event-sourced Workflow Monad... Seriously! by Wojtek Pituła (Scalar Conference 2025)**](https://www.youtube.com/watch?v=2-WUxH7vVsw)        |  Scala 3   |    🇬🇧 EN    | 2025    | 🚀 Scalar Conf           |
 | [**Explorations in Variance by Michael Pilquist**](https://www.youtube.com/watch?v=VZWLRepyNvo)                                                        |   Scala    |    🇬🇧 EN    | 2014    |                          |
 | [**Functional event-driven architecture by Gabriel Volpe (Scalar Conference 2023)**](https://www.youtube.com/watch?v=s2VgqF-aMPA)                      |  Scala 3   |    🇬🇧 EN    | 2023    | 🚀 Scalar Conf           |
+| [**Hands-on Dotty — Dmitry Petrashko**](https://www.youtube.com/watch?v=aftdOFuVU1o)                                                                   |   Scala    |    🇬🇧 EN    | 2015    |                          |
+| [**How To Abstract Over Context by Martin Odersky**](https://www.youtube.com/watch?v=uiorT754IwA)                                                      |   Scala    |    🇬🇧 EN    | 2018    |                          |
 | [**Making Capabilities Safe and Convenient by Martin Odersky (Lambda Days 2025)**](https://www.youtube.com/watch?v=CJ19_h5cECY)                        |  Scala 3   |    🇬🇧 EN    | 2025    | 🚀 Scalar Conf           |
 | [**Metaprogramming — making easy problems hard enough to get promoted... by Holden Karau**](https://www.youtube.com/watch?v=pyjMyxrUHdQ)               |   Scala    |    🇬🇧 EN    | 2023    |                          |
 | [**Pretty little compilers by Valentin Kasas (Scalar Conference 2023)**](https://www.youtube.com/watch?v=tDdyGrEaZfM)                                  |  Scala 3   |    🇬🇧 EN    | 2023    | 🚀 Scalar Conf           |

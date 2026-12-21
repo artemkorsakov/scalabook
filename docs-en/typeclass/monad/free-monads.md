@@ -462,6 +462,7 @@ This is a powerful abstraction at the core of many effect systems (Cats Effect, 
 - [Learn Functional Programming course/tutorial on Scala](https://github.com/dehun/learn-fp)
 - [Learning Scalaz](http://eed3si9n.com/learning-scalaz/Free+Monad.html)
 - [Monadic IO: Laziness Makes You Free](https://noelwelsh.com/posts/monadic-io-laziness-makes-you-free/)
+- [Stack Safety for Free by Phil Freeman](https://functorial.com/stack-safety-for-free/index.pdf)
 - [Stackless Scala With Free Monads - Runar Oli Bjarnason](https://blog.higher-order.com/assets/trampolines.pdf)
 - [Why free monads matter](https://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
 

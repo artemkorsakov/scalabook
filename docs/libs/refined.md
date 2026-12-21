@@ -542,12 +542,14 @@ Person.refine("Andrew", 150, "id")
     - [Lightweight Non-Negative Numerics for Better Scala Type Signatures - Erik Erlandson](http://erikerlandson.github.io/blog/2015/08/18/lightweight-non-negative-numerics-for-better-scala-type-signatures/)
     - [On Eliminating Error in Distributed Software Systems - Colin Breck][thetypesystem]
     - [Parse, don’t validate - Alexis King][parse, don’t validate]
+    - [Practical uses for Unboxed Tagged Types](https://etorreborre.blogspot.com/2011/11/practical-uses-for-unboxed-tagged-types.html)
     - [Refined types in Scala - Daniel Ciocîrlan](https://blog.rockthejvm.com/refined-types/)
     - [Refined types in Scala: the Good, the Bad and the Ugly - Manuel Rodríguez](https://medium.com/swlh/refined-types-the-good-the-bad-and-the-ugly-ee971e5d9137)
     - [Refined types, what are they good for? - Malcolm](https://beyondthelines.net/programming/refined-types/)
     - [Refined типы в Scala - hakain](https://habr.com/ru/articles/574080/)
     - [Refinement types in practice - Peter Mortier](https://kwark.github.io/refined-in-practice-bescala/#1)
     - [Refining your data from configuration to database - Pere Villega](https://underscore.io/blog/posts/2017/03/07/refined-data-config-database.html)
+    - [SMT-Based Checking of Predicate-Qualified Types for Scala by Schmid, Kuncak](http://lara.epfl.ch/~kuncak/papers/SchmidKuncak16CheckingPredicate.pdf)
     - [Tests - can we have too many? - Jack Low][tests]
     - [Type safety with Iron - Michał Pawlik](https://blog.michal.pawlik.dev/posts/scala/iron/)
     - [Type safety with refined - Michał Pawlik](https://blog.michalp.net/posts/scala/refined/)

@@ -843,6 +843,7 @@ import Scalaz.*
 - [Applicative programming with effects - Conor Mcbride, Ross Paterson](https://dl.acm.org/doi/10.1017/s0956796807006326)
 - [Automatic parallelisation of for-comprehensions in Scala 3](https://virtuslab.com/blog/scala/scala-3-automatic-parallelisation-for-comprehensions)
 - [Cats](https://typelevel.org/cats/typeclasses/applicative.html)
+- [Free Applicative Functors](https://arxiv.org/pdf/1403.0749)
 - [Functional Programming in Scala, Second Edition](https://www.manning.com/books/functional-programming-in-scala-second-edition?query=Functional%20Programming%20in%20Scala,%20Second%20Edition)
 - [Functional Programming in Scala, Second Edition, Wiki](https://github.com/fpinscala/fpinscala/wiki/Chapter-12:-Applicative-and-traversable-functors)
 - [Herding Cats](http://eed3si9n.com/herding-cats/Applicative.html)

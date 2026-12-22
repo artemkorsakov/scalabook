@@ -237,6 +237,7 @@ Cats Effect предлагает выразительный и безопасн�
 - [The Making of an IO - Daniel Spiewak](https://www.youtube.com/watch?v=g_jP47HFpWA)
 - [Traversing Cats Effect IOs Part-3](https://yadukrishnan.live/traversing-cats-effect-ios-part-3)
 - [Typelevel by Rock the Code](https://www.youtube.com/playlist?list=PLmtsMNDRU0ByzHzqLdoaeuKntdwCCB1d3)
+- [Why not both?](https://gist.github.com/djspiewak/a775b73804c581f4028fea2e98482b3c)
 
 [home]: https://typelevel.org/cats-effect/
 [doc]: https://typelevel.org/cats-effect/docs/getting-started

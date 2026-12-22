@@ -90,4 +90,5 @@ _(раздел пока пуст)_
 |--------------------------------------------------------------------------------------------------------------------------------------------------------|:---------:|:-------:|--------|----------------|
 | [**Compilers are Databases by Martin Odersky (JVMLS 2015)**](https://www.youtube.com/watch?v=WxyyJyB_Ssc)                                              |  Scala 3  |  🇬🇧 EN  | 2015   |                |
 | [**Custom stream operators made safe and simple with Libretto by Tomas Mikula (Scalar Conference 2023)**](https://www.youtube.com/watch?v=iPn4iwSu5Sw) |  Scala 3  |  🇬🇧 EN  | 2023   |                |
+| [**Metaprogramming in Dotty - Nicolas Stucki**](https://www.youtube.com/watch?v=ZfDS_gJyPTc)                                                           |  Scala 3  |  🇬🇧 EN  | 2019   |                |
 | [**SF Scala by Guillaume Martres**](https://www.youtube.com/watch?v=wCFbYu7xEJA)                                                                       |  Scala 3  |  🇬🇧 EN  | 2016   |                |

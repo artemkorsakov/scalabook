@@ -53,6 +53,7 @@ This makes using type classes in Scala convenient and elegant.
 - [Type classes in Algebird][algebird]
 - [Type classes in Cats][cats]
 - [Type classes in Spire][spire]
+- [Algebird by Ian O'Connell: SF Scala](https://www.youtube.com/watch?v=wTE56cpttTk)
 - [Cats: Type Classes](https://typelevel.org/cats/typeclasses.html)
 - [Category Theory Resources](https://github.com/prathyvsh/category-theory-resources)
 - [Deriving Typeclass Instances](https://xebia.com/blog/automatically-deriving-typeclass-instances-in-scala-3/)
@@ -61,6 +62,7 @@ This makes using type classes in Scala convenient and elegant.
 - [On Scala, Functional Programming and Type-Classes](https://alexn.org/blog/2012/11/02/scala-functional-programming-type-classes/)
 - [Scala Implicits: Type Classes Here I Come](https://debasishg.blogspot.com/2010/06/scala-implicits-type-classes-here-i.html)
 - [Scala Type-class Hierarchy - Tony Morris](https://blog.tmorris.net/posts/scala-type-class-hierarchy/index.html)
+- [scala.collection.approximate](https://www.youtube.com/watch?v=yzitqjUI6ok)
 - [Some Notes in Hostility Toward Subtyping](https://apocalisp.wordpress.com/2009/08/27/hostility-toward-subtyping/)
 - [Subtype type classes don't work](https://typelevel.org/blog/2016/09/30/subtype-typeclasses.html)
 - [The Power of Type-classes with Scala implicit defs](https://blog.tmorris.net/posts/the-power-of-type-classes-with-scala-implicit-defs/index.html)

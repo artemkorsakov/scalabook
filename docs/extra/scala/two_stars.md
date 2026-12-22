@@ -154,3 +154,4 @@
 | [**Functional Structures**](https://www.youtube.com/playlist?list=PLFrwDVdSrYE6dy14XCmUtRAJuhCxuzJp0)                                                  |  Scala 2  |  🇬🇧 EN  | 2015   | λ ФП                     |
 | [**Pure Functional Database Programming with Fixpoint Types—Rob Norris**](https://www.youtube.com/watch?v=7xSfLPD6tiQ)                                 |  Scala 2  |  🇬🇧 EN  | 2016   |                          |
 | [**Simplicitly: foundations and applications of implicit function types**](https://dl.acm.org/doi/10.1145/3158130)                                     |  Scala 2  |  🇬🇧 EN  | 2018   | 🧮 Система типов         |
+| [**Working Hard to Keep It Simple by Martin Odersky (OSCON Java 2011)**](https://www.youtube.com/watch?v=3jg1AheF4n0)                                  |  Scala 2  |  🇬🇧 EN  | 2011   |                          |

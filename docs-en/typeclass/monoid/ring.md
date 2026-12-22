@@ -107,6 +107,7 @@ Ring.one[Rational]
 - [Link to the exercises repository][sample]
 - [Spire home page](https://typelevel.org/spire/)
 - [Spire User's Guide](https://typelevel.org/spire/guide.html)
+- [Why all rings should have a 1? by Bjorn Poonen](https://arxiv.org/pdf/1404.0135)
 - [Wikipedia](https://en.wikipedia.org/wiki/Ring_(mathematics))
 
 [sample]: https://gitverse.ru/scalabook/typeclasses

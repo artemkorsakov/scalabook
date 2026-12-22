@@ -67,6 +67,7 @@ _(section is empty)_
 - Alphabetically within categories
 @:@
 
-| Name                                                                                                | 🌐 Language   | 📅 Year | 💬 Comment          |
-|------------------------------------------------------------------------------------------------------|:------------:|---------|----------------------|
-| [**MIT 6.001 Structure and Interpretation**](https://www.youtube.com/playlist?list=PLE18841CABEA24090) | 🇬🇧 EN  | 1986    | 🎓 CS Classic       |
+| Name                                                                                                                               | 🌐 Language | 📅 Year | 💬 Comment    |
+|------------------------------------------------------------------------------------------------------------------------------------|:-----------:|---------|---------------|
+| [**MIT 6.001 Structure and Interpretation**](https://www.youtube.com/playlist?list=PLE18841CABEA24090)                             |    🇬🇧 EN    | 1986    | 🎓 CS Classic |
+| [**Richard Feldman on Roc, AI, Teaching, and Avoiding Fancy Functional Programming**](https://www.youtube.com/watch?v=gs7OLhdZJvk) |    🇬🇧 EN    | 2026    |               |

@@ -92,3 +92,4 @@ _(раздел пока пуст)_
 | [**Custom stream operators made safe and simple with Libretto by Tomas Mikula (Scalar Conference 2023)**](https://www.youtube.com/watch?v=iPn4iwSu5Sw) |  Scala 3  |  🇬🇧 EN  | 2023   |                |
 | [**Metaprogramming in Dotty - Nicolas Stucki**](https://www.youtube.com/watch?v=ZfDS_gJyPTc)                                                           |  Scala 3  |  🇬🇧 EN  | 2019   |                |
 | [**SF Scala by Guillaume Martres**](https://www.youtube.com/watch?v=wCFbYu7xEJA)                                                                       |  Scala 3  |  🇬🇧 EN  | 2016   |                |
+| [**Testable Compiler Plugin Development in Scala 3 by Jack Viers (Scala Days 2023 Seattle)**](https://www.youtube.com/watch?v=UpsRLbEHmik)             |  Scala 3  |  🇬🇧 EN  | 2023   |                |

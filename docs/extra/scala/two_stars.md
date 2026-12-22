@@ -144,6 +144,7 @@
 | [**Metaprogramming — making easy problems hard enough to get promoted... by Holden Karau**](https://www.youtube.com/watch?v=pyjMyxrUHdQ)               |   Scala   |  🇬🇧 EN  | 2023   |                          |
 | [**Pretty little compilers by Valentin Kasas (Scalar Conference 2023)**](https://www.youtube.com/watch?v=tDdyGrEaZfM)                                  |  Scala 3  |  🇬🇧 EN  | 2023   | 🚀 Scalar Conf           |
 | [**Recursion schemes with Higherkindness by Oli Makhasoeva & Andy Scott (Scale By The Bay 2019)**](https://www.youtube.com/watch?v=tP77Ryy9Qxs)        |  Scala 3  |  🇬🇧 EN  | 2019   | 🚀 Scale By The Bay Conf |
+| [**Tools for Taming Tangled Code! by Seth Tisue (SF Scala)**](https://www.youtube.com/watch?v=0nk5yphpSYQ)                                             |  Scala 3  |  🇬🇧 EN  | 2018   |                          |
 | [**Type-safe vibe-coding a CRUD application**](https://www.youtube.com/watch?v=mJ2uYnGR3lI)                                                            |  Scala 3  |  🇬🇧 EN  | 2025   |                          |
 | [**Scala 3 Type System**](https://www.youtube.com/watch?v=vuTFg5g_f6w)                                                                                 |  Scala 3  |  🇬🇧 EN  | 2023   | 🧮 Система типов         |
 | [**Slow-Auto, Inconvenient-Semi: escaping false dichotomy with sanely-automatic derivation**](https://www.youtube.com/watch?v=M54ux51H6Fo)             |  Scala 3  |  🇬🇧 EN  | 2025   | 🚀 Scalar Conf           |

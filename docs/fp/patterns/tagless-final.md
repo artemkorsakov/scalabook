@@ -425,6 +425,7 @@ class CheckoutService[F[_]: Monad](
 **Ссылки:**
 
 - [Ссылка на репозиторий с упражнениями][sample]
+- [A Few Things You Always Wanted to Know About Tagless-Final](https://www.youtube.com/watch?v=gPHo6moN9Uk)
 - [Final tagless encodings have little to do with typeclasses](https://www.foxhound.systems/blog/final-tagless/)
 - [Tagless Final for Humans by Noel Welsh | Scalar Conference 2025](https://www.youtube.com/watch?v=nyMwp7--rY4)
 - [Tagless Final style][kiselyov]

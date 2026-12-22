@@ -186,6 +186,7 @@ factorial(10)   // 3628800
 - [Functional Programming in Scala, Second Edition, Chapter 1-2 by Michael Pilquist, Rúnar Bjarnason, and Paul Chiusano](https://www.manning.com/books/functional-programming-in-scala-second-edition?query=Functional%20Programming%20in%20Scala,%20Second%20Edition)
 - [Functional Programming is Based](https://www.inner-product.com/posts/fp-is-based/)
 - [Functional Programming Isn't the Answer](https://degoes.net/articles/fp-is-not-the-answer)
+- [Functional Programming with Effects by Rob Norris](https://www.youtube.com/watch?v=30q6BkBv5MY)
 - [Functional Scala](https://www.youtube.com/playlist?list=PLjtl9Y7VJMWtZz3g0LjMhO54_KBL8Tfwl)
 - [Imperative vs Functional Programming](https://apocalisp.wordpress.com/2011/05/30/imperative-vs-functional-programming/)
 - [In Defense of OOFP](https://alexn.org/blog/2018/02/12/in-defense-oofp/)

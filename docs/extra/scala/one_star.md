@@ -172,11 +172,13 @@
 | [**Scala Implicits Revisited • Martin Odersky • YOW! 2020**](https://www.youtube.com/watch?v=dr0PUXQhg3M)                                             |  Scala 3  |  🇬🇧 EN  | 2020   |                         |
 | [**Scala project from scratch**](https://www.youtube.com/watch?v=EIE-6gx_qi0)                                                                         |  Scala 3  |  🇬🇧 EN  | 2021   |                         |
 | [**Scala Tips**](https://www.youtube.com/playlist?list=PLmtsMNDRU0Bzj7INIrLugi3a_WClwQuiS)                                                            |  Scala 3  |  🇬🇧 EN  | 2023   | Rock the JVM (плейлист) |
+| [**Scala & Dotty current status by Dmitry Petrashko, EPFL(ScalaUA Conference)**](https://www.youtube.com/watch?v=flSQMp1RmTQ)         |  Scala 3  |  🇬🇧 EN  | 2016   |                         |
 | [**ScalaSphere: Guillaume Martres "Hacking on Dotty: a live demo"**](https://www.youtube.com/watch?v=0OOYGeZLHs4)                                     |  Scala 3  |  🇬🇧 EN  | 2016   |                         |
 | [**Scala's Role in PL Ecosystem**](https://www.youtube.com/watch?v=7mTNZeiIK7E)                                                                       |  Scala 3  |  🇬🇧 EN  | 2023   | Martin Odersky          |
 | [**SF Scala: Lucas Kuczera Interview**](https://www.youtube.com/watch?v=_VMDH3qldiU)                                                                  |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
 | [**The Best Scala Libraries I Use in Every Project**](https://www.youtube.com/watch?v=ZymD5NuOwdA)                                                    |  Scala 3  |  🇬🇧 EN  | 2023   | DevInsideYou            |
-| [**The future of Scala by Paweł Marks**](https://www.youtube.com/watch?v=eHBdJb4JBLo)       |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
+| [**The Business of the Scala Programming Language with John A. De Goes**](https://www.youtube.com/watch?v=yNc9f_4Pt3k)                                |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
+| [**The future of Scala by Paweł Marks**](https://www.youtube.com/watch?v=eHBdJb4JBLo)                                                                 |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
 | [**What's new in Scala 3: Implicits!**](https://www.youtube.com/watch?v=TdwkzNq2gY0)                                                                  |  Scala 3  |  🇬🇧 EN  | 2021   |                         |
 | [**Where Are the Scala Frameworks? Functional Scala 2024 talk**](https://www.youtube.com/watch?v=kspYDoJWn4I)                                         |  Scala 3  |  🇬🇧 EN  | 2024   |                         |
 | [**Working with Dotty (ING Scala Meetup)**](https://www.youtube.com/watch?v=qqqfImDtduE)                                                              |  Scala 3  |  🇬🇧 EN  | 2021   |                         |

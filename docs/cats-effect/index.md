@@ -230,6 +230,7 @@ Cats Effect предлагает выразительный и безопасн�
 - [How do Fibers Work? A Peek Under the Hood by Fabio Labella](https://www.youtube.com/watch?v=x5_MmZVLiSM)
 - [Intro to Cats-Effect (Gavin Bisesi)](https://www.youtube.com/watch?v=83pXEdCpY4A)
 - [Lazy and Eager Computations in Cats using Eval](https://yadukrishnan.live/lazy-and-eager-computations-in-cats-using-eval)
+- [Pull Push: Please stop polluting our imperative languages with pure concepts-Curry On by Ron Pressler](https://www.youtube.com/watch?v=449j7oKQVkc)
 - [Retry Failing Tasks with Cats and Scala - Alexandru Nedelcu](https://alexn.org/blog/2020/08/03/on-error-retry-loop/)
 - [Retrying Cats Effect Failures With Ease](https://yadukrishnan.live/retrying-cats-effect-failures-with-ease)
 - [Saint Scala-митап Яндекс Вертикалей](https://www.youtube.com/watch?v=04Y1IAFTLXA)

@@ -393,6 +393,7 @@ classDiagram
 
 - [Ссылка на репозиторий с упражнениями][sample]
 - [Learning Scalaz](http://eed3si9n.com/learning-scalaz/sum+function.html)
+- [Monoidal Parsing—Edward Kmett](https://www.youtube.com/watch?v=Txf7swrcLYs)
 - [More on Monoids and Monads](https://apocalisp.wordpress.com/2010/07/21/more-on-monoids-and-monads/)
 - [On Monoids](https://apocalisp.wordpress.com/2010/06/14/on-monoids/)
 - [Scala with Cats][Scala with Cats]

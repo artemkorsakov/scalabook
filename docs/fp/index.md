@@ -189,6 +189,7 @@ factorial(10)   // 3628800
 - [Functional Programming Isn't the Answer](https://degoes.net/articles/fp-is-not-the-answer)
 - [Functional Programming with Effects by Rob Norris](https://www.youtube.com/watch?v=30q6BkBv5MY)
 - [Functional Scala](https://www.youtube.com/playlist?list=PLjtl9Y7VJMWtZz3g0LjMhO54_KBL8Tfwl)
+- [Grokking Functional Programming - Płachta Michał](https://www.manning.com/books/grokking-functional-programming?utm_source=twis&utm_medium=affiliate&utm_campaign=affiliate&a_aid=twis)
 - [Imperative vs Functional Programming](https://apocalisp.wordpress.com/2011/05/30/imperative-vs-functional-programming/)
 - [In Defense of OOFP](https://alexn.org/blog/2018/02/12/in-defense-oofp/)
 - [Introduction to Functional Programming - Bird, Wadler](https://archive.org/details/introductiontofu0000bird/mode/2up)

@@ -852,6 +852,7 @@ import Scalaz.*
 - [Scala with Cats](https://scalawithcats.com/dist/scala-with-cats.html#apply-and-applicative)
 - [Scalaz API](https://javadoc.io/doc/org.scalaz/scalaz-core_3/7.3.6/scalaz/Applicative.html)
 - [SKB – Scala Applicative](https://leobenkel.com/2021/01/skb-scala-applicative/)
+- [The Essence of the Iterator Pattern by Gibbons, Oliveira](https://dl.acm.org/doi/10.5555/2228095.2228102)
 - [Tour of Scala](https://tourofscala.com/scala/applicative)
 
 [sample]: https://gitverse.ru/scalabook/typeclasses

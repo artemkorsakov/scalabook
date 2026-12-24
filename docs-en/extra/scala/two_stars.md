@@ -147,6 +147,7 @@
 | [**Tools for Taming Tangled Code! by Seth Tisue (SF Scala)**](https://www.youtube.com/watch?v=0nk5yphpSYQ)                                             |  Scala 3   |    🇬🇧 EN    | 2018    |                          |
 | [**Type-safe vibe-coding a CRUD application**](https://www.youtube.com/watch?v=mJ2uYnGR3lI)                                                            |  Scala 3   |    🇬🇧 EN    | 2025    |                          |
 | [**Scala 3 Type System**](https://www.youtube.com/watch?v=vuTFg5g_f6w)                                                                                 |  Scala 3   |    🇬🇧 EN    | 2023    | 🧮 Система типов         |
+| [**Scala Speedrun. Season 1.**](https://www.youtube.com/playlist?list=PL9SJrES3EGUTaiSjO-WhtcoavlnfafLik)                                              |  Scala 3   |    🇬🇧 EN    | 2019    |                          |
 | [**Slow-Auto, Inconvenient-Semi: escaping false dichotomy with sanely-automatic derivation**](https://www.youtube.com/watch?v=M54ux51H6Fo)             |  Scala 3   |    🇬🇧 EN    | 2025    | 🚀 Scalar Conf           |
 | [**О дивный контекстный мир Scala**](https://www.youtube.com/watch?v=fR0hj-Lz1Vc)                                                                      |  Scala 2   |    🇷🇺 RU    | 2023    | 🧠 Контексты             |
 | [**A Tour of Functional Type Classes via Scodec and Simulacrum by Michael Pilquist**](https://www.youtube.com/watch?v=CtyzSZ3Z5_w)                     |  Scala 2   |    🇬🇧 EN    | 2015    |                          |

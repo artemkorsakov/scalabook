@@ -926,6 +926,7 @@ val result = allFalse.foldr(Eval.True) { (a, b) =>
 
 - [Link to the repository with exercises][sample]
 - [Classic abstractions used in FP](https://habr.com/ru/articles/896660/)
+- [A tutorial on the universality and expressiveness of fold - Hutton](https://people.cs.nott.ac.uk/pszgmh/fold.pdf)
 - [Cats](https://typelevel.org/cats/typeclasses/foldable.html)
 - [Folds for Imperative Programmers](https://blog.tmorris.net/posts/folds-for-imperative-programmers/index.html)
 - [Functional Programming in Scala, Second Edition, Chapter 10](https://www.manning.com/books/functional-programming-in-scala-second-edition?query=Functional%20Programming%20in%20Scala,%20Second%20Edition)

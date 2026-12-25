@@ -389,7 +389,7 @@ s1.pull.echo
 
 ```dotty
 s1.pull.uncons
-// val res2: Pull[Nothing, Nothing, Option[(Chunk[Int], Stream[Nothing, Int])]] = <function1>
+// val res2: Pull[Nothing, Nothing, Option[(Chunk[Int], Stream[Nothing, Int])]]
 ```
 
 Давайте рассмотрим его тип результата:
@@ -415,7 +415,6 @@ def tk[F[_], O](n: Long): Pipe[F, O, O] =
       case None => Pull.done
     }
   in => go(in, n).stream
-// def tk[F[_$1], O](n: Long): Pipe[F, O, O]  
 
 Stream(1, 2, 3, 4).through(tk(2)).toList
 // List(1, 2)

@@ -25,7 +25,7 @@ object Dependencies {
   }
 
   object fs2 {
-    private val version = "3.14.0"
+    private val version = "3.16.0"
 
     val core     = "co.fs2" %% "fs2-core"             % version
     val io       = "co.fs2" %% "fs2-io"               % version
@@ -88,6 +88,10 @@ object Dependencies {
       catsEffect.core,
       catsEffect.kernel,
       catsEffect.std,
+      fs2.core,
+      fs2.io,
+      fs2.reactive,
+      fs2.scodec,
       log4cats.core,
       log4cats.slf4j,
       reactify.reactify

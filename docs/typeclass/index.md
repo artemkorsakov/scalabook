@@ -53,6 +53,8 @@
 - [Классы типов в Algebird][algebird]
 - [Классы типов в Cats][cats]
 - [Классы типов в Spire][spire]
+- [Классические абстракции используемые в ФП](https://habr.com/ru/articles/896660/)
+- [Жаргон функционального программирования](https://habr.com/ru/articles/310172/)
 - [Algebird by Ian O'Connell: SF Scala](https://www.youtube.com/watch?v=wTE56cpttTk)
 - [Cats: Type Classes](https://typelevel.org/cats/typeclasses.html)
 - [Category Theory Resources](https://github.com/prathyvsh/category-theory-resources)

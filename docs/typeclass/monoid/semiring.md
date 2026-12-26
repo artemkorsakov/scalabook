@@ -166,6 +166,7 @@ Semiring.pow(Rational(1, 2), 3)
 **Ссылки:**
 
 - [Ссылка на репозиторий с упражнениями][sample]
+- [Сказ о полукольцах](https://habr.com/ru/articles/446082/)
 - [A tale on Semirings](https://typelevel.org/blog/2018/11/02/semirings.html)
 - [Spire home page](https://typelevel.org/spire/)
 - [Spire User's Guide](https://typelevel.org/spire/guide.html)

@@ -53,8 +53,16 @@ This makes using type classes in Scala convenient and elegant.
 - [Type classes in Algebird][algebird]
 - [Type classes in Cats][cats]
 - [Type classes in Spire][spire]
+- [Абстрактная алгебра в действии](https://habr.com/ru/articles/655059/)
 - [Классические абстракции используемые в ФП](https://habr.com/ru/articles/896660/)
 - [Жаргон функционального программирования](https://habr.com/ru/articles/310172/)
+- [Монады за 15 минут](https://habr.com/ru/articles/445800/)
+- [Монады как паттерн переиспользования кода](https://habr.com/ru/articles/490112/)
+- [Монады с точки зрения программистов (и немного теории категорий)](https://habr.com/ru/articles/445488/)
+- [Моноиды, полугруппы и все-все-все](https://habr.com/ru/companies/jugru/articles/340178/)
+- [От моноидов к алгебрам де Моргана. Строим абстракции на Haskell](https://habr.com/ru/articles/323832/)
+- [Стековая машина на моноидах](https://habr.com/ru/articles/429530/)
+- [Язык мироздания — теория групп и теория категорий](https://habr.com/ru/articles/879808/)
 - [Algebird by Ian O'Connell: SF Scala](https://www.youtube.com/watch?v=wTE56cpttTk)
 - [Cats: Type Classes](https://typelevel.org/cats/typeclasses.html)
 - [Category Theory Resources](https://github.com/prathyvsh/category-theory-resources)

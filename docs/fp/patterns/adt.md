@@ -513,6 +513,7 @@ type UserSession = (UserId, List[UserAction])
 
 - [Ссылка на репозиторий с упражнениями][sample]
 - [Алгебраические типы данных и их использование в программировании - Роман Душкин](https://fprog.ru/2009/issue2/roman-dushkin-algebraic-data-types/)
+- [Зоопарк Алгебрaических Типов Данных](https://habr.com/ru/articles/207126/)
 - [Algebraic data type - wikipedia](https://wiki.haskell.org/Algebraic_data_type)
 - [Algebraic Data Types](https://web.archive.org/web/20151003164111/https://www.fpcomplete.com/school/starting-with-haskell/introduction-to-haskell/2-algebraic-data-types)
 - [Church-encoded payment types by Mark Seemann](https://blog.ploeh.dk/2018/06/18/church-encoded-payment-types/)

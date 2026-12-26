@@ -27,5 +27,6 @@
 - [API Design for Heaps](https://typelevel.org/blog/2016/11/17/heaps.html)
 - [Designing a Purely Functional Data Structure](https://kostyukov.net/posts/designing-a-pfds/)
 - [Алгоритмика - Базовые структуры данных](https://ru.algorithmica.org/cs/basic-structures/)
+- [Чисто функциональные структуры данных](https://habr.com/ru/articles/208918/)
 
 [source]: https://gitverse.ru/scalabook/algorithms

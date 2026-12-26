@@ -180,5 +180,6 @@ Both of these situations are handled transparently in `StreamDecoder`:
 **References:**
 
 - [Fs2 home page][home]
+- [Scodec for Scala 3](https://www.youtube.com/watch?v=UMsrLyvEobs)
 
 [home]: https://fs2.io/#/

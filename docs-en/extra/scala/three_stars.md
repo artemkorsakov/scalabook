@@ -58,6 +58,8 @@ _(section is empty)_
 
 | Name                                                                                                                                      | 📖 Version | 🌐 Lang | 📅 Year | 💬 Comment |
 |-------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:-------:|---------|------------|
+| [Simplicitly. Foundations and Applications of Implicit Function Types](https://infoscience.epfl.ch/record/229878/files/simplicitly_1.pdf) |   Scala    |  🇬🇧 EN  | 2018    |            |
+| [The Effect Pattern and Effect Systems in Scala](https://rockthejvm.com/articles/the-effect-pattern)                                      |  Scala 3   |  🇬🇧 EN  | 2025    |            |
 | [Жизнь, смерть и управление ресурсами в Scala](https://habr.com/ru/companies/kryptonite/articles/842332)                                  |  Scala 3   |  🇷🇺 RU  | 2024    |            |
 | [Категории типов. Часть 1. Hom-типы](https://habr.com/ru/articles/929144/)                                                                |  Scala 3   |  🇷🇺 RU  | 2026    |            |
 | [Категории типов. Часть 2. Функторы](https://habr.com/ru/articles/933016/)                                                                |  Scala 3   |  🇷🇺 RU  | 2026    |            |
@@ -71,10 +73,8 @@ _(section is empty)_
 | [Обобщённые типы. Часть 3/3. Применение контейнерных типов](https://habr.com/ru/articles/807495/)                                         |  Scala 3   |  🇷🇺 RU  | 2024    |            |
 | [Объяснение direct-style эффектов](https://habr.com/ru/articles/1059768/)                                                                 |  Scala 3   |  🇷🇺 RU  | 2026    |            |
 | [Особенности сред исполнения эффектов в Scala](https://habr.com/ru/companies/tbank/articles/736056)                                       |  Scala 3   |  🇷🇺 RU  | 2023    |            |
-| [Simplicitly. Foundations and Applications of Implicit Function Types](https://infoscience.epfl.ch/record/229878/files/simplicitly_1.pdf) |   Scala    |  🇬🇧 EN  | 2018    |            |
-| [The Effect Pattern and Effect Systems in Scala](https://rockthejvm.com/articles/the-effect-pattern)                                      |  Scala 3   |  🇬🇧 EN  | 2025    |            |
-| [Возвращаясь к Неразмеченным Конечным Интерпретаторам с Dotty](https://habr.com/ru/articles/325874/)                                      |  Scala 2   |  🇷🇺 RU  | 2017    |            |
 | [Stackless Function Composition](https://mpilquist.github.io/blog/2017/03/11/stackless-function-composition/)                             |  Scala 2   |  🇬🇧 EN  | 2017    |            |
+| [Возвращаясь к Неразмеченным Конечным Интерпретаторам с Dotty](https://habr.com/ru/articles/325874/)                                      |  Scala 2   |  🇷🇺 RU  | 2017    |            |
 
 ## 🎥 Videos
 
@@ -88,8 +88,8 @@ _(section is empty)_
 - Alphabetically within categories
 @:@
 
-| Name                                                                                                                                                   | 📺 Version | 🌐 Language | 📅 Year | 💬 Comment |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:-----------:|---------|------------|
+| Name                                                                                                                                               | 📺 Version | 🌐 Language | 📅 Year | 💬 Comment |
+|----------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:-----------:|---------|------------|
 | [Compilers are Databases by Martin Odersky (JVMLS 2015)](https://www.youtube.com/watch?v=WxyyJyB_Ssc)                                              |  Scala 3   |    🇬🇧 EN    | 2015    |            |
 | [Custom stream operators made safe and simple with Libretto by Tomas Mikula (Scalar Conference 2023)](https://www.youtube.com/watch?v=iPn4iwSu5Sw) |  Scala 3   |    🇬🇧 EN    | 2023    |            |
 | [Embedding Generic Monadic Transformer into Scala by Ruslan Shevchenko (Lambda Days 2022)](https://www.youtube.com/watch?v=dxBvGLpbgA8)            |  Scala 3   |    🇬🇧 EN    | 2022    |            |

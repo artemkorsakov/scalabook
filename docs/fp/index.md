@@ -163,6 +163,7 @@ factorial(10)   // 3628800
 - [Жаргон функционального программирования](https://habr.com/ru/articles/310172/)
 - [Не использовать `null`](https://docs.scala-lang.org/scala3/book/first-look-at-types.html#nothing-and-null)
 - [Не морочьте мне голову со своим функциональным программированием](https://habr.com/ru/companies/oleg-bunin/articles/462505/)
+- [Неофициальный путеводитель по мозгу Рича Хики](https://habr.com/ru/articles/161885/)
 - [От Аристотеля до Тьюринга: что такое функциональное программирование и как оно облегчает жизнь](https://habr.com/ru/companies/avito/articles/926544/)
 - [«Паттерны» функционального программирования](https://habr.com/ru/articles/337880/)
 - [Почему функциональное программирование такое сложное?](https://habr.com/ru/articles/505928/)

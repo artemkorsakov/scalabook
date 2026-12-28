@@ -158,8 +158,11 @@
 |---------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:-----------:|---------|-------------------------|
 | [10+ Scala Concepts You Need to Know](https://www.youtube.com/watch?v=nI57LUpjGrk)                                                                |  Scala 3   |    🇬🇧 EN    | 2023    | DevInsideYou            |
 | [A Tour of Scala 3](https://www.youtube.com/watch?v=_Rnrx2lo9cw)                                                                                  |  Scala 3   |    🇬🇧 EN    | 2023    | Martin Odersky          |
+| [Creator of Scala: Comparing Languages And How AI Will Impact Them by Martin Odersky](https://www.youtube.com/watch?v=LdN4sPWM-WY)                |  Scala 3   |    🇬🇧 EN    | 2026    | Martin Odersky          |
+| [Demystifying Scala 3 Types Bill Venners](https://www.youtube.com/watch?v=nOfefWAQRoU)                                                            |  Scala 3   |    🇬🇧 EN    | 2025    |                         |
 | [Have we found the holy enum? by Jacek Kunicki (Scalar Conference 2023)](https://www.youtube.com/watch?v=YlVVhLvN71Y)                             |  Scala 3   |    🇬🇧 EN    | 2023    |                         |
 | [How does Incremental Compilation Work with Scala 3 by Jamie Thompson (Scala Days 2023 Seattle)](https://www.youtube.com/watch?v=1uuFxEAiPuQ)     |  Scala 3   |    🇬🇧 EN    | 2023    |                         |
+| [How to read complex code - Felienne Hermans](https://www.youtube.com/watch?v=GUtfW7SHMc4)                                                        |   Scala    |    🇬🇧 EN    | 2021    |                         |
 | [Making Scala batteries - Included with Scala toolkit by Szymon Rodziewicz (Scalar Conference 2023)](https://www.youtube.com/watch?v=nA9gRGpOOJc) |   Scala    |    🇬🇧 EN    | 2023    |                         |
 | [Making sense of initialization order in Scala by Dmytro Petrashko at Scalar Conf 2016](https://www.youtube.com/watch?v=hYvr0NtSyXI)              |   Scala    |    🇬🇧 EN    | 2016    |                         |
 | [Martin Odersky on the Future of Scala, Learning, Teaching and the Quest for the Perfect Language](https://www.youtube.com/watch?v=tmpPueoffVM)   |   Scala    |    🇬🇧 EN    | 2025    | Rock the JVM            |

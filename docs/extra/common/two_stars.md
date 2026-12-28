@@ -68,7 +68,8 @@ _(раздел пока пуст)_
 - В алфавитном порядке внутри категорий
 @:@
 
-| Название                                                                                                                       | 🌐 Язык | 📅 Год | 💬 Комментарий |
-|--------------------------------------------------------------------------------------------------------------------------------|:-------:|--------|----------------|
-| [MIT 6.001 Structure and Interpretation](https://www.youtube.com/playlist?list=PLE18841CABEA24090)                             |  🇬🇧 EN  | 1986   | 🎓 Классика CS |
-| [Richard Feldman on Roc, AI, Teaching, and Avoiding Fancy Functional Programming](https://www.youtube.com/watch?v=gs7OLhdZJvk) |  🇬🇧 EN  | 2026   |                |
+| Название                                                                                                                                | 🌐 Язык | 📅 Год | 💬 Комментарий |
+|-----------------------------------------------------------------------------------------------------------------------------------------|:-------:|--------|----------------|
+| [From Managing Scala to Managing People by Maria Livia Chiorean (Scala Days 2023 Seattle)](https://www.youtube.com/watch?v=B8aMf5p2kVg) |  🇬🇧 EN  | 2023   |                |
+| [MIT 6.001 Structure and Interpretation](https://www.youtube.com/playlist?list=PLE18841CABEA24090)                                      |  🇬🇧 EN  | 1986   | 🎓 Классика CS |
+| [Richard Feldman on Roc, AI, Teaching, and Avoiding Fancy Functional Programming](https://www.youtube.com/watch?v=gs7OLhdZJvk)          |  🇬🇧 EN  | 2026   |                |

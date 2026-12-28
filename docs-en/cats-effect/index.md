@@ -215,6 +215,7 @@ Cats Effect offers an expressive and safe way to build parallel systems in Scala
 - [Cats by example – State](https://www.youtube.com/watch?v=T8fhAHw9GM0&amp;list=PLy4hTMY6erDBmvZiEDjtCTP8XCdhaXc2c)
 - [Cats Effect 3 by Daniel Spiewak](https://www.youtube.com/watch?v=KZtVBtOrP50)
 - [Cats Effect 3 for Beginners Part-1](https://yadukrishnan.live/cats-effect-3-for-beginners-part-1)
+- [Cats Effect - Dispatcher, Supervisor, IOLocal by Kamil Kloch (Scalar Conference 2023)](https://www.youtube.com/watch?v=DTni0RHV_Ds)
 - [Cats Effect Fibers](https://blog.rockthejvm.com/cats-effect-fibers/)
 - [Cats Effect vs ZIO](https://softwaremill.com/cats-effect-vs-zio/)
 - [Cats Effect: The IO Monad for Scala by Gabriel Volpe](https://www.youtube.com/watch?v=8_TWM2t97r4)

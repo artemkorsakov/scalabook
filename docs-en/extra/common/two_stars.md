@@ -68,7 +68,8 @@ _(section is empty)_
 - Alphabetically within categories
 @:@
 
-| Name                                                                                                                               | 🌐 Language | 📅 Year | 💬 Comment    |
-|------------------------------------------------------------------------------------------------------------------------------------|:-----------:|---------|---------------|
-| [MIT 6.001 Structure and Interpretation](https://www.youtube.com/playlist?list=PLE18841CABEA24090)                             |    🇬🇧 EN    | 1986    | 🎓 CS Classic |
-| [Richard Feldman on Roc, AI, Teaching, and Avoiding Fancy Functional Programming](https://www.youtube.com/watch?v=gs7OLhdZJvk) |    🇬🇧 EN    | 2026    |               |
+| Name                                                                                                                                    | 🌐 Language | 📅 Year | 💬 Comment    |
+|-----------------------------------------------------------------------------------------------------------------------------------------|:-----------:|---------|---------------|
+| [From Managing Scala to Managing People by Maria Livia Chiorean (Scala Days 2023 Seattle)](https://www.youtube.com/watch?v=B8aMf5p2kVg) |    🇬🇧 EN    | 2023    |               |
+| [MIT 6.001 Structure and Interpretation](https://www.youtube.com/playlist?list=PLE18841CABEA24090)                                      |    🇬🇧 EN    | 1986    | 🎓 CS Classic |
+| [Richard Feldman on Roc, AI, Teaching, and Avoiding Fancy Functional Programming](https://www.youtube.com/watch?v=gs7OLhdZJvk)          |    🇬🇧 EN    | 2026    |               |

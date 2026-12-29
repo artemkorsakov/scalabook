@@ -160,6 +160,7 @@
 | [A Tour of Scala 3](https://www.youtube.com/watch?v=_Rnrx2lo9cw)                                                                                  |  Scala 3   |    🇬🇧 EN    | 2023    | Martin Odersky          |
 | [Creator of Scala: Comparing Languages And How AI Will Impact Them by Martin Odersky](https://www.youtube.com/watch?v=LdN4sPWM-WY)                |  Scala 3   |    🇬🇧 EN    | 2026    | Martin Odersky          |
 | [Demystifying Scala 3 Types Bill Venners](https://www.youtube.com/watch?v=nOfefWAQRoU)                                                            |  Scala 3   |    🇬🇧 EN    | 2025    |                         |
+| [Does language choice even matter in the AI era? #ScalaDays](https://www.youtube.com/watch?v=tCsp4kZz_RE&list=PLSwkkO70hN24&index=14)             |  Scala 3   |    🇬🇧 EN    | 2026    |                         |
 | [Have we found the holy enum? by Jacek Kunicki (Scalar Conference 2023)](https://www.youtube.com/watch?v=YlVVhLvN71Y)                             |  Scala 3   |    🇬🇧 EN    | 2023    |                         |
 | [How does Incremental Compilation Work with Scala 3 by Jamie Thompson (Scala Days 2023 Seattle)](https://www.youtube.com/watch?v=1uuFxEAiPuQ)     |  Scala 3   |    🇬🇧 EN    | 2023    |                         |
 | [How to read complex code - Felienne Hermans](https://www.youtube.com/watch?v=GUtfW7SHMc4)                                                        |   Scala    |    🇬🇧 EN    | 2021    |                         |

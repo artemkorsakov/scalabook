@@ -171,6 +171,7 @@ factorial(10)   // 3628800
 - [Функциональное программирование: в Java и C# слишком много церемоний](https://habr.com/ru/companies/jugru/articles/328042/)
 - [Функциональное программирование: то, что вам (наверно) рассказывали. Если вы слушали](https://habr.com/ru/articles/492460/)
 - [Харрисон - Введение в функциональное программирование](https://funprog-ru.github.io/)
+- [Что мы рассказываем про FP программистам на других языках, Scala-митап 2025, Казань](https://vkvideo.ru/video-226874299_456239083)
 - [Шпаргалка по функциональному программированию](https://habr.com/ru/companies/yandex/articles/547786/)
 - [A Beginner-Friendly Tour through Functional Programming in Scala](https://degoes.net/articles/easy-monads)
 - [A bite of functional programming (in Scala)](https://scalac.io/blog/functional-programming-in-scala/)

@@ -97,6 +97,7 @@ _(section is empty)_
 |----------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:-----------:|---------|------------|
 | [Compilers are Databases by Martin Odersky (JVMLS 2015)](https://www.youtube.com/watch?v=WxyyJyB_Ssc)                                              |  Scala 3   |    🇬🇧 EN    | 2015    |            |
 | [Custom stream operators made safe and simple with Libretto by Tomas Mikula (Scalar Conference 2023)](https://www.youtube.com/watch?v=iPn4iwSu5Sw) |  Scala 3   |    🇬🇧 EN    | 2023    |            |
+| [Cyfra: Scala on GPU by Szymon Rodziewicz, Marcin Złakowski (#ScalaDays)](https://www.youtube.com/watch?v=ZncAQNTXOSQ&list=PLSwkkO70hN24&index=10) |  Scala 3   |    🇬🇧 EN    | 2026    |            |
 | [Embedding Generic Monadic Transformer into Scala by Ruslan Shevchenko (Lambda Days 2022)](https://www.youtube.com/watch?v=dxBvGLpbgA8)            |  Scala 3   |    🇬🇧 EN    | 2022    |            |
 | [Introduction to Scala 3 Macros - How Macros Work, Quoting, Matching and Reflection](https://www.youtube.com/watch?v=8TMvIIoaAPs)                  |  Scala 3   |    🇬🇧 EN    | 2025    |            |
 | [Metaprogramming in Dotty - Nicolas Stucki](https://www.youtube.com/watch?v=ZfDS_gJyPTc)                                                           |  Scala 3   |    🇬🇧 EN    | 2019    |            |

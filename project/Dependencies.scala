@@ -23,6 +23,16 @@ object Dependencies {
     val kernel = "org.typelevel" %% "cats-effect-kernel" % version
     val std    = "org.typelevel" %% "cats-effect-std"    % version
   }
+  
+  object cyfra {
+    private val version = "0.1.0-RC1"
+    private val lwjglVersion = "3.4.3"
+
+    val core        = "io.computenode" %% "cyfra-foton" % version
+    val lwjgl       = "org.lwjgl"      % "lwjgl"        % lwjglVersion classifier "natives-macos-arm64"
+    val lwjglVma    = "org.lwjgl"      % "lwjgl-vma"    % lwjglVersion classifier "natives-macos-arm64"
+    val lwjglVulkan = "org.lwjgl"      % "lwjgl-vulkan" % lwjglVersion classifier "natives-macos-arm64"
+  }
 
   object fs2 {
     private val version = "3.16.0"
@@ -88,6 +98,10 @@ object Dependencies {
       catsEffect.core,
       catsEffect.kernel,
       catsEffect.std,
+      cyfra.core,
+      cyfra.lwjgl,
+      cyfra.lwjglVma,
+      cyfra.lwjglVulkan,
       fs2.core,
       fs2.io,
       fs2.reactive,

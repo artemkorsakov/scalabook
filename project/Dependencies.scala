@@ -28,10 +28,12 @@ object Dependencies {
     private val version = "0.1.0-RC1"
     private val lwjglVersion = "3.4.3"
 
-    val core        = "io.computenode" %% "cyfra-foton" % version
-    val lwjgl       = "org.lwjgl"      % "lwjgl"        % lwjglVersion classifier "natives-macos-arm64"
-    val lwjglVma    = "org.lwjgl"      % "lwjgl-vma"    % lwjglVersion classifier "natives-macos-arm64"
-    val lwjglVulkan = "org.lwjgl"      % "lwjgl-vulkan" % lwjglVersion classifier "natives-macos-arm64"
+    val core        = "io.computenode" %% "cyfra-core"      % version
+    val foton       = "io.computenode" %% "cyfra-foton"      % version
+    val fs2interop  = "io.computenode" %% "cyfra-fs2interop" % version
+    val lwjgl       = "org.lwjgl"      % "lwjgl"             % lwjglVersion classifier "natives-macos-arm64"
+    val lwjglVma    = "org.lwjgl"      % "lwjgl-vma"         % lwjglVersion classifier "natives-macos-arm64"
+    val lwjglVulkan = "org.lwjgl"      % "lwjgl-vulkan"      % lwjglVersion classifier "natives-macos-arm64"
   }
 
   object fs2 {
@@ -44,9 +46,10 @@ object Dependencies {
   }
 
   object http4s {
-    private val version = "0.23.38"
+    private val version = "0.23.39"
 
-    val server = "org.http4s" %% "http4s-server"       % version
+    val emberServer = "org.http4s" %% "http4s-ember-server" % version
+    val server      = "org.http4s" %% "http4s-server"       % version
   }
 
   object iron {
@@ -79,8 +82,13 @@ object Dependencies {
   }
 
   object sttp {
-    val client = "com.softwaremill.sttp.client4" %% "core" % "4.1.0"
-    val model  = "com.softwaremill.sttp.model" %% "core" % "1.9.0"
+    private val tapirVersion = "1.14.5"
+    
+    val client            = "com.softwaremill.sttp.client4" %% "core"                    % "4.2.0"
+    val model             = "com.softwaremill.sttp.model"   %% "core"                    % "1.9.2"
+    val tapirHttp4sServer = "com.softwaremill.sttp.tapir"   %% "tapir-http4s-server"     % tapirVersion
+    val tapirJson         = "com.softwaremill.sttp.tapir"   %% "tapir-json-circe"        % tapirVersion
+    val tapirSwagger      = "com.softwaremill.sttp.tapir"   %% "tapir-swagger-ui-bundle" % tapirVersion
   }
 
   object weaver {
@@ -99,6 +107,8 @@ object Dependencies {
       catsEffect.kernel,
       catsEffect.std,
       cyfra.core,
+      cyfra.foton,
+      cyfra.fs2interop,
       cyfra.lwjgl,
       cyfra.lwjglVma,
       cyfra.lwjglVulkan,
@@ -106,9 +116,13 @@ object Dependencies {
       fs2.io,
       fs2.reactive,
       fs2.scodec,
+      http4s.emberServer,
       log4cats.core,
       log4cats.slf4j,
-      reactify.reactify
+      reactify.reactify,
+      sttp.tapirHttp4sServer,
+      sttp.tapirJson,
+      sttp.tapirSwagger
     )
 
   val exampleTestLibs: Seq[ModuleID] =

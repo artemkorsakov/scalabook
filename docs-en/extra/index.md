@@ -7,18 +7,21 @@ This section contains useful resources for learning Scala and related topics in 
 ### Basic Materials
 
 - [Official Documentation](https://docs.scala-lang.org/ru/) - the best starting point for learning the language, covering core concepts and syntax.
+- [Scala Roadmap](https://roadmap.sh/scala) - it’s a good knowledge map.
+  The right way to use it: open it up, look at the structure, pick 2–3 topics, close it, 
+  and go study those topics using other sources — then come back to track your progress and identify the next block to tackle.
 
 ### Study Materials
 
 Materials are grouped by difficulty level:
 
-| Level | Name             | Description                                         |
-|:-----:|------------------|-----------------------------------------------------|
-|    ✯    | Foundational     | basics                                              |
-|   ✯✯    | Advanced         | confident practitioner                              |
-|   ✯✯✯   | Master           | deep understanding                                  |
-|  ✯✯✯✯   | Expert           | non-standard problems                               |
-|  ✯✯✯✯✯  | Specialized      | research and unique topics                          |
+|   Level    | Name         | Description                |
+|:----------:|--------------|----------------------------|
+|     ✯     | Foundational | basics                     |
+|    ✯✯    | Advanced     | confident practitioner     |
+|   ✯✯✯   | Master       | deep understanding         |
+|  ✯✯✯✯  | Expert       | non-standard problems      |
+| ✯✯✯✯✯ | Specialized  | research and unique topics |
 
 Each resource includes a brief description of its content.
 

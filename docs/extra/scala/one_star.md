@@ -160,6 +160,7 @@
 | [Декомпозиция в Scala 3](https://vkvideo.ru/video-211972724_456239235)                                                                            |  Scala 3  |  🇷🇺 RU  | 2023   |                         |
 | [10+ Scala Concepts You Need to Know](https://www.youtube.com/watch?v=nI57LUpjGrk)                                                                |  Scala 3  |  🇬🇧 EN  | 2023   | DevInsideYou            |
 | [A Tour of Scala 3](https://www.youtube.com/watch?v=_Rnrx2lo9cw)                                                                                  |  Scala 3  |  🇬🇧 EN  | 2023   | Martin Odersky          |
+| [A Typelevel Prospectus by Arman Bilge #ScalaDays](https://www.youtube.com/watch?v=Zob6LT7s4n8&list=PLSwkkO70hN24&index=24)                       |  Scala 3  |  🇬🇧 EN  | 2026   | TypeLevel               |
 | [Creator of Scala: Comparing Languages And How AI Will Impact Them by Martin Odersky](https://www.youtube.com/watch?v=LdN4sPWM-WY)                |  Scala 3  |  🇬🇧 EN  | 2026   | Martin Odersky          |
 | [Demystifying Scala 3 Types Bill Venners](https://www.youtube.com/watch?v=nOfefWAQRoU)                                                            |  Scala 3  |  🇬🇧 EN  | 2025   |                         |
 | [Does language choice even matter in the AI era? #ScalaDays](https://www.youtube.com/watch?v=tCsp4kZz_RE&list=PLSwkkO70hN24&index=14)             |  Scala 3  |  🇬🇧 EN  | 2026   |                         |
@@ -188,6 +189,7 @@
 | [The Best Scala Libraries I Use in Every Project](https://www.youtube.com/watch?v=ZymD5NuOwdA)                                                    |  Scala 3  |  🇬🇧 EN  | 2023   | DevInsideYou            |
 | [The Business of the Scala Programming Language with John A. De Goes](https://www.youtube.com/watch?v=yNc9f_4Pt3k)                                |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
 | [The future of Scala by Paweł Marks](https://www.youtube.com/watch?v=eHBdJb4JBLo)                                                                 |  Scala 3  |  🇬🇧 EN  | 2023   |                         |
+| [The state of Scala in 2026 by Piotr Chabelski, Lukas Rytz #ScalaDays](https://www.youtube.com/watch?v=LKxuAdrnKgc&list=PLSwkkO70hN24&index=42)   |  Scala 3  |  🇬🇧 EN  | 2026   | 🚀 ScalaDays            |
 | [What's new in Scala 3: all the "small" things](https://www.youtube.com/watch?v=GCuskYmhvAc)                                                      |  Scala 3  |  🇬🇧 EN  | 2020   |                         |
 | [What's new in Scala 3: Implicits!](https://www.youtube.com/watch?v=TdwkzNq2gY0)                                                                  |  Scala 3  |  🇬🇧 EN  | 2021   |                         |
 | [Where Are the Scala Frameworks? Functional Scala 2024 talk](https://www.youtube.com/watch?v=kspYDoJWn4I)                                         |  Scala 3  |  🇬🇧 EN  | 2024   |                         |

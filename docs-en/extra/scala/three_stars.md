@@ -93,14 +93,17 @@ _(section is empty)_
 - Alphabetically within categories
 @:@
 
-| Name                                                                                                                                               | 📺 Version | 🌐 Language | 📅 Year | 💬 Comment |
-|----------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:-----------:|---------|------------|
-| [Compilers are Databases by Martin Odersky (JVMLS 2015)](https://www.youtube.com/watch?v=WxyyJyB_Ssc)                                              |  Scala 3   |    🇬🇧 EN    | 2015    |            |
-| [Custom stream operators made safe and simple with Libretto by Tomas Mikula (Scalar Conference 2023)](https://www.youtube.com/watch?v=iPn4iwSu5Sw) |  Scala 3   |    🇬🇧 EN    | 2023    |            |
-| [Cyfra: Scala on GPU by Szymon Rodziewicz, Marcin Złakowski (#ScalaDays)](https://www.youtube.com/watch?v=ZncAQNTXOSQ&list=PLSwkkO70hN24&index=10) |  Scala 3   |    🇬🇧 EN    | 2026    |            |
-| [Embedding Generic Monadic Transformer into Scala by Ruslan Shevchenko (Lambda Days 2022)](https://www.youtube.com/watch?v=dxBvGLpbgA8)            |  Scala 3   |    🇬🇧 EN    | 2022    |            |
-| [Introduction to Scala 3 Macros - How Macros Work, Quoting, Matching and Reflection](https://www.youtube.com/watch?v=8TMvIIoaAPs)                  |  Scala 3   |    🇬🇧 EN    | 2025    |            |
-| [Metaprogramming in Dotty - Nicolas Stucki](https://www.youtube.com/watch?v=ZfDS_gJyPTc)                                                           |  Scala 3   |    🇬🇧 EN    | 2019    |            |
-| [Scala Macros Series by Kalin Does Code](https://www.youtube.com/watch?v=EZUYeu3Sus4&list=PLdN_zFyLBVR8jQFNsBzwdPKxIZhD033oa)                      |  Scala 3   |    🇬🇧 EN    | 2025    |            |
-| [SF Scala by Guillaume Martres](https://www.youtube.com/watch?v=wCFbYu7xEJA)                                                                       |  Scala 3   |    🇬🇧 EN    | 2016    |            |
-| [Testable Compiler Plugin Development in Scala 3 by Jack Viers (Scala Days 2023 Seattle)](https://www.youtube.com/watch?v=UpsRLbEHmik)             |  Scala 3   |    🇬🇧 EN    | 2023    |            |
+| Name                                                                                                                                                          | 📺 Version | 🌐 Language | 📅 Year | 💬 Comment |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|:-----------:|---------|------------|
+| [Blazing-Fast Lambda Calculus via Metaprogramming by Alex Nemish #ScalaDays](https://www.youtube.com/watch?v=xwRdY8Ht-o0&list=PLSwkkO70hN24&index=22)         |  Scala 3   |    🇬🇧 EN    | 2026    |            |
+| [Compilers are Databases by Martin Odersky (JVMLS 2015)](https://www.youtube.com/watch?v=WxyyJyB_Ssc)                                                         |  Scala 3   |    🇬🇧 EN    | 2015    |            |
+| [Custom stream operators made safe and simple with Libretto by Tomas Mikula (Scalar Conference 2023)](https://www.youtube.com/watch?v=iPn4iwSu5Sw)            |  Scala 3   |    🇬🇧 EN    | 2023    |            |
+| [Cyfra: Scala on GPU by Szymon Rodziewicz, Marcin Złakowski (#ScalaDays)](https://www.youtube.com/watch?v=ZncAQNTXOSQ&list=PLSwkkO70hN24&index=10)            |  Scala 3   |    🇬🇧 EN    | 2026    |            |
+| [Embedding Generic Monadic Transformer into Scala by Ruslan Shevchenko (Lambda Days 2022)](https://www.youtube.com/watch?v=dxBvGLpbgA8)                       |  Scala 3   |    🇬🇧 EN    | 2022    |            |
+| [Introduction to Scala 3 Macros - How Macros Work, Quoting, Matching and Reflection](https://www.youtube.com/watch?v=8TMvIIoaAPs)                             |  Scala 3   |    🇬🇧 EN    | 2025    |            |
+| [Metaprogramming in Dotty - Nicolas Stucki](https://www.youtube.com/watch?v=ZfDS_gJyPTc)                                                                      |  Scala 3   |    🇬🇧 EN    | 2019    |            |
+| [Optimizing Scala bytecode for fun and profit by Solal Pirelli #ScalaDays](https://www.youtube.com/watch?v=gYHLihItvnI&list=PLSwkkO70hN24&index=34)           |  Scala 3   |    🇬🇧 EN    | 2026    |            |
+| [Scala Macros Series by Kalin Does Code](https://www.youtube.com/watch?v=EZUYeu3Sus4&list=PLdN_zFyLBVR8jQFNsBzwdPKxIZhD033oa)                                 |  Scala 3   |    🇬🇧 EN    | 2025    |            |
+| [Securing Typelevel: Lessons from the GitHub SOS Fund by Antonio Jimenez #ScalaDays](https://www.youtube.com/watch?v=Og1z8A3C4Rg&list=PLSwkkO70hN24&index=27) |  Scala 3   |    🇬🇧 EN    | 2026    |            |
+| [SF Scala by Guillaume Martres](https://www.youtube.com/watch?v=wCFbYu7xEJA)                                                                                  |  Scala 3   |    🇬🇧 EN    | 2016    |            |
+| [Testable Compiler Plugin Development in Scala 3 by Jack Viers (Scala Days 2023 Seattle)](https://www.youtube.com/watch?v=UpsRLbEHmik)                        |  Scala 3   |    🇬🇧 EN    | 2023    |            |
